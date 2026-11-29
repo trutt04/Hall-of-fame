@@ -3,8 +3,8 @@
   "ok": true,
   "reason": "ok",
   "detail": "Synced season 2026, week 12",
-  "lastAttempt": "2026-11-28T19:53:33Z",
-  "lastSuccess": "2026-11-28T19:53:33Z",
+  "lastAttempt": "2026-11-29T01:05:25Z",
+  "lastSuccess": "2026-11-29T01:05:25Z",
   "consecutiveFailures": 0,
   "internal": { "failingSince": null, "alertSent": false, "historyCheckedAt": "2026-11-28T19:53:33Z" }
 }
