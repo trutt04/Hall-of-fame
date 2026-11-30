@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "espn",
-  "generatedAt": "2026-11-30T04:12:09Z",
+  "generatedAt": "2026-11-30T04:47:12Z",
   "league": {
     "id": 70578866,
     "name": "Dan's Real Cool League",
@@ -44,7 +44,7 @@
           { "name": "Breece Hall", "pos": "RB", "slot": "RB", "points": 2.3, "projected": 14.11 },
           { "name": "Chris Olave", "pos": "WR", "slot": "WR", "points": 20.9, "projected": 14.11 },
           { "name": "DJ Moore", "pos": "WR", "slot": "WR", "points": 3.5, "projected": 12.59 },
-          { "name": "Harold Fannin Jr.", "pos": "TE", "slot": "TE", "points": 8.5, "projected": 11.6 },
+          { "name": "Harold Fannin Jr.", "pos": "TE", "slot": "TE", "points": 10.9, "projected": 11.6 },
           { "name": "Jaylen Waddle", "pos": "WR", "slot": "FLEX", "points": 10.3, "projected": 9.9 },
           { "name": "Broncos D/ST", "pos": "D/ST", "slot": "D/ST", "points": 8, "projected": 6.21 },
           { "name": "Cam Little", "pos": "K", "slot": "K", "points": 15, "projected": 12.8 }
@@ -123,7 +123,7 @@
         "emptyStarters": [],
         "badStarters": [],
         "starters": [
-          { "name": "Deshaun Watson", "pos": "QB", "slot": "QB", "points": 18.44, "projected": 22.49 },
+          { "name": "Deshaun Watson", "pos": "QB", "slot": "QB", "points": 19.4, "projected": 22.49 },
           { "name": "Saquon Barkley", "pos": "RB", "slot": "RB", "points": 0.7, "projected": 14.57 },
           { "name": "Derrick Henry", "pos": "RB", "slot": "RB", "points": 9.6, "projected": 14.92 },
           { "name": "Tetairoa McMillan", "pos": "WR", "slot": "WR", "points": 0, "projected": 13.64 },
@@ -314,7 +314,7 @@
           { "name": "Jakobi Meyers", "pos": "WR", "slot": "BE", "points": 12, "projected": 14.27 },
           { "name": "Xavier Worthy", "pos": "WR", "slot": "BE", "points": 0, "projected": 6.52 },
           { "name": "Adonai Mitchell", "pos": "WR", "slot": "BE", "points": 18.5, "projected": 11.09 },
-          { "name": "Fernando Mendoza", "pos": "QB", "slot": "BE", "points": 14.36, "projected": 18.18 }
+          { "name": "Fernando Mendoza", "pos": "QB", "slot": "BE", "points": 13.96, "projected": 18.18 }
         ]
       }
     },
@@ -1071,15 +1071,15 @@
       "playoff": false,
       "bracket": "NONE",
       "home": { "teamId": 6, "points": 115.24, "projected": 115.24 },
-      "away": { "teamId": 9, "points": 143.24, "projected": 143.48 },
+      "away": { "teamId": 9, "points": 143.24, "projected": 143.24 },
       "winner": "undecided"
     },
     {
       "week": 12,
       "playoff": false,
       "bracket": "NONE",
-      "home": { "teamId": 4, "points": 118.74, "projected": 119.26 },
-      "away": { "teamId": 1, "points": 152.24, "projected": 152.62 },
+      "home": { "teamId": 4, "points": 118.74, "projected": 118.74 },
+      "away": { "teamId": 1, "points": 154.64, "projected": 154.64 },
       "winner": "undecided"
     },
     {
@@ -1094,7 +1094,7 @@
       "week": 12,
       "playoff": false,
       "bracket": "NONE",
-      "home": { "teamId": 3, "points": 92.44, "projected": 106.81 },
+      "home": { "teamId": 3, "points": 93.4, "projected": 107.04 },
       "away": { "teamId": 11, "points": 87, "projected": 87 },
       "winner": "undecided"
     },
