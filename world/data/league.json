@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "espn",
-  "generatedAt": "2026-11-30T03:27:30Z",
+  "generatedAt": "2026-11-30T04:12:09Z",
   "league": {
     "id": 70578866,
     "name": "Dan's Real Cool League",
@@ -44,7 +44,7 @@
           { "name": "Breece Hall", "pos": "RB", "slot": "RB", "points": 2.3, "projected": 14.11 },
           { "name": "Chris Olave", "pos": "WR", "slot": "WR", "points": 20.9, "projected": 14.11 },
           { "name": "DJ Moore", "pos": "WR", "slot": "WR", "points": 3.5, "projected": 12.59 },
-          { "name": "Harold Fannin Jr.", "pos": "TE", "slot": "TE", "points": 5.1, "projected": 11.6 },
+          { "name": "Harold Fannin Jr.", "pos": "TE", "slot": "TE", "points": 8.5, "projected": 11.6 },
           { "name": "Jaylen Waddle", "pos": "WR", "slot": "FLEX", "points": 10.3, "projected": 9.9 },
           { "name": "Broncos D/ST", "pos": "D/ST", "slot": "D/ST", "points": 8, "projected": 6.21 },
           { "name": "Cam Little", "pos": "K", "slot": "K", "points": 15, "projected": 12.8 }
@@ -123,7 +123,7 @@
         "emptyStarters": [],
         "badStarters": [],
         "starters": [
-          { "name": "Deshaun Watson", "pos": "QB", "slot": "QB", "points": 15.88, "projected": 22.49 },
+          { "name": "Deshaun Watson", "pos": "QB", "slot": "QB", "points": 18.44, "projected": 22.49 },
           { "name": "Saquon Barkley", "pos": "RB", "slot": "RB", "points": 0.7, "projected": 14.57 },
           { "name": "Derrick Henry", "pos": "RB", "slot": "RB", "points": 9.6, "projected": 14.92 },
           { "name": "Tetairoa McMillan", "pos": "WR", "slot": "WR", "points": 0, "projected": 13.64 },
@@ -167,7 +167,7 @@
         "starters": [
           { "name": "Josh Allen", "pos": "QB", "slot": "QB", "points": 3.54, "projected": 20.84 },
           { "name": "Christian McCaffrey", "pos": "RB", "slot": "RB", "points": 19.1, "projected": 18.32 },
-          { "name": "Ashton Jeanty", "pos": "RB", "slot": "RB", "points": 6.9, "projected": 15.9 },
+          { "name": "Ashton Jeanty", "pos": "RB", "slot": "RB", "points": 13.8, "projected": 15.9 },
           { "name": "Rome Odunze", "pos": "WR", "slot": "WR", "points": 27.7, "projected": 11.04 },
           { "name": "Stefon Diggs", "pos": "WR", "slot": "WR", "points": 13.6, "projected": 12.77 },
           { "name": "Tyler Warren", "pos": "TE", "slot": "TE", "points": 12.3, "projected": 7.53 },
@@ -266,7 +266,7 @@
           { "name": "Charlie Smyth", "pos": "K", "slot": "K", "points": 3, "projected": 7.1 }
         ],
         "bench": [
-          { "name": "Quinshon Judkins", "pos": "RB", "slot": "BE", "points": 8.3, "projected": 15.98 },
+          { "name": "Quinshon Judkins", "pos": "RB", "slot": "BE", "points": 8.6, "projected": 15.98 },
           { "name": "Tyler Allgeier", "pos": "RB", "slot": "BE", "points": 16.6, "projected": 8.45 },
           { "name": "Deebo Samuel Sr.", "pos": "WR", "slot": "BE", "points": 16.9, "projected": 9.96 },
           { "name": "Braelon Allen", "pos": "RB", "slot": "BE", "points": 8.4, "projected": 8.43 },
@@ -314,7 +314,7 @@
           { "name": "Jakobi Meyers", "pos": "WR", "slot": "BE", "points": 12, "projected": 14.27 },
           { "name": "Xavier Worthy", "pos": "WR", "slot": "BE", "points": 0, "projected": 6.52 },
           { "name": "Adonai Mitchell", "pos": "WR", "slot": "BE", "points": 18.5, "projected": 11.09 },
-          { "name": "Fernando Mendoza", "pos": "QB", "slot": "BE", "points": 9.44, "projected": 18.18 }
+          { "name": "Fernando Mendoza", "pos": "QB", "slot": "BE", "points": 14.36, "projected": 18.18 }
         ]
       }
     },
@@ -389,15 +389,15 @@
           { "name": "Travis Kelce", "pos": "TE", "slot": "TE", "points": 11.1, "projected": 11.48 },
           { "name": "Caleb Douglas", "pos": "WR", "slot": "FLEX", "points": 7.9, "projected": 10.73 },
           { "name": "Vikings D/ST", "pos": "D/ST", "slot": "D/ST", "points": 17, "projected": 6.67 },
-          { "name": "Matt Gay", "pos": "K", "slot": "K", "points": 6, "projected": 7.29 }
+          { "name": "Matt Gay", "pos": "K", "slot": "K", "points": 13, "projected": 7.29 }
         ],
         "bench": [
           { "name": "Jeremiyah Love", "pos": "RB", "slot": "BE", "points": 0, "projected": 0 },
           { "name": "Aaron Jones Sr.", "pos": "RB", "slot": "BE", "points": 14, "projected": 10.46 },
           { "name": "Jared Goff", "pos": "QB", "slot": "BE", "points": 18.82, "projected": 21.43 },
-          { "name": "Tre Tucker", "pos": "WR", "slot": "BE", "points": 0, "projected": 8.34 },
+          { "name": "Tre Tucker", "pos": "WR", "slot": "BE", "points": 3.4, "projected": 8.34 },
           { "name": "DeMario Douglas", "pos": "WR", "slot": "BE", "points": 4, "projected": 8.92 },
-          { "name": "Michael Mayer", "pos": "TE", "slot": "BE", "points": 15, "projected": 7.57 },
+          { "name": "Michael Mayer", "pos": "TE", "slot": "BE", "points": 18.3, "projected": 7.57 },
           { "name": "Bears D/ST", "pos": "D/ST", "slot": "BE", "points": -2, "projected": 4.42 }
         ]
       }
@@ -1071,15 +1071,15 @@
       "playoff": false,
       "bracket": "NONE",
       "home": { "teamId": 6, "points": 115.24, "projected": 115.24 },
-      "away": { "teamId": 9, "points": 136.24, "projected": 138.54 },
+      "away": { "teamId": 9, "points": 143.24, "projected": 143.48 },
       "winner": "undecided"
     },
     {
       "week": 12,
       "playoff": false,
       "bracket": "NONE",
-      "home": { "teamId": 4, "points": 111.84, "projected": 116.86 },
-      "away": { "teamId": 1, "points": 148.84, "projected": 152.5 },
+      "home": { "teamId": 4, "points": 118.74, "projected": 119.26 },
+      "away": { "teamId": 1, "points": 152.24, "projected": 152.62 },
       "winner": "undecided"
     },
     {
@@ -1094,7 +1094,7 @@
       "week": 12,
       "playoff": false,
       "bracket": "NONE",
-      "home": { "teamId": 3, "points": 89.88, "projected": 110.62 },
+      "home": { "teamId": 3, "points": 92.44, "projected": 106.81 },
       "away": { "teamId": 11, "points": 87, "projected": 87 },
       "winner": "undecided"
     },
