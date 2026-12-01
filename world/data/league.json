@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "espn",
-  "generatedAt": "2026-12-01T19:57:56Z",
+  "generatedAt": "2026-12-01T21:56:22Z",
   "league": {
     "id": 70578866,
     "name": "Dan's Real Cool League",
@@ -122,7 +122,7 @@
         "ir": [],
         "emptyStarters": [],
         "badStarters": [
-          { "name": "Deshaun Watson", "pos": "QB", "slot": "QB", "why": "OUT" },
+          { "name": "Deshaun Watson", "pos": "QB", "slot": "QB", "why": "IR" },
           { "name": "Derrick Henry", "pos": "RB", "slot": "RB", "why": "BYE" },
           { "name": "Zay Flowers", "pos": "WR", "slot": "WR", "why": "BYE" },
           { "name": "Jets D/ST", "pos": "D/ST", "slot": "D/ST", "why": "BYE" }
