@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "espn",
-  "generatedAt": "2026-12-02T16:19:20Z",
+  "generatedAt": "2026-12-02T18:57:57Z",
   "league": {
     "id": 70578866,
     "name": "Dan's Real Cool League",
@@ -297,7 +297,7 @@
       "roster": {
         "ir": [],
         "emptyStarters": [],
-        "badStarters": [],
+        "badStarters": [{ "name": "Antonio Williams", "pos": "WR", "slot": "FLEX", "why": "OUT" }],
         "starters": [
           { "name": "Kirk Cousins", "pos": "QB", "slot": "QB", "points": 0, "projected": 19.45 },
           { "name": "Kyren Williams", "pos": "RB", "slot": "RB", "points": 0, "projected": 16.28 },
