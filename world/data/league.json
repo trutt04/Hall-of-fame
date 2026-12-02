@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "espn",
-  "generatedAt": "2026-12-02T02:00:09Z",
+  "generatedAt": "2026-12-02T04:18:59Z",
   "league": {
     "id": 70578866,
     "name": "Dan's Real Cool League",
@@ -37,11 +37,11 @@
       "roster": {
         "ir": [{ "name": "Wan'Dale Robinson", "pos": "WR" }],
         "emptyStarters": [],
-        "badStarters": [{ "name": "Breece Hall", "pos": "RB", "slot": "RB", "why": "BYE" }],
+        "badStarters": [],
         "starters": [
           { "name": "C.J. Stroud", "pos": "QB", "slot": "QB", "points": 0, "projected": 19.89 },
           { "name": "Jahmyr Gibbs", "pos": "RB", "slot": "RB", "points": 0, "projected": 29.24 },
-          { "name": "Breece Hall", "pos": "RB", "slot": "RB", "points": 0, "projected": 0 },
+          { "name": "Jordan Mason", "pos": "RB", "slot": "RB", "points": 0, "projected": 11.16 },
           { "name": "Chris Olave", "pos": "WR", "slot": "WR", "points": 0, "projected": 14.31 },
           { "name": "DJ Moore", "pos": "WR", "slot": "WR", "points": 0, "projected": 13.62 },
           { "name": "Harold Fannin Jr.", "pos": "TE", "slot": "TE", "points": 0, "projected": 10.27 },
@@ -50,8 +50,8 @@
           { "name": "Cam Little", "pos": "K", "slot": "K", "points": 0, "projected": 11.63 }
         ],
         "bench": [
+          { "name": "Breece Hall", "pos": "RB", "slot": "BE", "points": 0, "projected": 0 },
           { "name": "Jonathon Brooks", "pos": "RB", "slot": "BE", "points": 0, "projected": 3.7 },
-          { "name": "Jordan Mason", "pos": "RB", "slot": "BE", "points": 0, "projected": 11.16 },
           { "name": "Woody Marks", "pos": "RB", "slot": "BE", "points": 0, "projected": 7.14 },
           { "name": "Tyler Shough", "pos": "QB", "slot": "BE", "points": 0, "projected": 0 },
           { "name": "Dylan Sampson", "pos": "RB", "slot": "BE", "points": 0, "projected": 9.41 },
@@ -335,7 +335,7 @@
       "pointsAgainst": 1547.98,
       "streakType": "LOSS",
       "streakLength": 6,
-      "moves": { "acquisitions": 26, "drops": 26, "trades": 0 },
+      "moves": { "acquisitions": 26, "drops": 27, "trades": 0 },
       "roster": {
         "ir": [],
         "emptyStarters": [],
@@ -343,22 +343,21 @@
         "starters": [
           { "name": "Anthony Richardson Sr.", "pos": "QB", "slot": "QB", "points": 0, "projected": 0 },
           { "name": "James Cook III", "pos": "RB", "slot": "RB", "points": 0, "projected": 18.82 },
-          { "name": "Chris Rodriguez Jr.", "pos": "RB", "slot": "RB", "points": 0, "projected": 6.2 },
+          { "name": "Omarion Hampton", "pos": "RB", "slot": "RB", "points": 0, "projected": 13.74 },
           { "name": "DeVonta Smith", "pos": "WR", "slot": "WR", "points": 0, "projected": 17.13 },
           { "name": "Ryan Flournoy", "pos": "WR", "slot": "WR", "points": 0, "projected": 6.42 },
-          { "name": "Mike Gesicki", "pos": "TE", "slot": "TE", "points": 0, "projected": 6.83 },
-          { "name": "Omarion Hampton", "pos": "RB", "slot": "FLEX", "points": 0, "projected": 13.74 },
+          { "name": "Tucker Kraft", "pos": "TE", "slot": "TE", "points": 0, "projected": 9.49 },
+          { "name": "Travis Etienne Jr.", "pos": "RB", "slot": "FLEX", "points": 0, "projected": 13.27 },
           { "name": "Lions D/ST", "pos": "D/ST", "slot": "D/ST", "points": 0, "projected": 5.59 },
           { "name": "Evan McPherson", "pos": "K", "slot": "K", "points": 0, "projected": 8.14 }
         ],
         "bench": [
-          { "name": "Travis Etienne Jr.", "pos": "RB", "slot": "BE", "points": 0, "projected": 13.27 },
-          { "name": "Tucker Kraft", "pos": "TE", "slot": "BE", "points": 0, "projected": 9.49 },
+          { "name": "Chris Rodriguez Jr.", "pos": "RB", "slot": "BE", "points": 0, "projected": 6.2 },
           { "name": "Denzel Boston", "pos": "WR", "slot": "BE", "points": 0, "projected": 11.09 },
-          { "name": "Malik Washington", "pos": "WR", "slot": "BE", "points": 0, "projected": 0 },
           { "name": "Omar Cooper Jr.", "pos": "WR", "slot": "BE", "points": 0, "projected": 0 },
           { "name": "Samaje Perine", "pos": "RB", "slot": "BE", "points": 0, "projected": 9.14 },
-          { "name": "Makai Lemon", "pos": "WR", "slot": "BE", "points": 0, "projected": 7.96 }
+          { "name": "Makai Lemon", "pos": "WR", "slot": "BE", "points": 0, "projected": 7.96 },
+          { "name": "Mike Gesicki", "pos": "TE", "slot": "BE", "points": 0, "projected": 6.83 }
         ]
       }
     },
@@ -1136,7 +1135,7 @@
       "week": 13,
       "playoff": false,
       "bracket": "NONE",
-      "home": { "teamId": 1, "points": 0, "projected": 116.29 },
+      "home": { "teamId": 1, "points": 0, "projected": 127.44 },
       "away": { "teamId": 3, "points": 0, "projected": 47.34 },
       "winner": "undecided"
     },
@@ -1144,7 +1143,7 @@
       "week": 13,
       "playoff": false,
       "bracket": "NONE",
-      "home": { "teamId": 8, "points": 0, "projected": 82.87 },
+      "home": { "teamId": 8, "points": 0, "projected": 92.6 },
       "away": { "teamId": 7, "points": 0, "projected": 105.72 },
       "winner": "undecided"
     },
