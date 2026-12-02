@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "espn",
-  "generatedAt": "2026-12-02T10:33:35Z",
+  "generatedAt": "2026-12-02T13:07:18Z",
   "league": {
     "id": 70578866,
     "name": "Dan's Real Cool League",
@@ -221,7 +221,7 @@
           { "name": "CeeDee Lamb", "pos": "WR", "slot": "WR", "points": 0, "projected": 20.76 },
           { "name": "Jameson Williams", "pos": "WR", "slot": "WR", "points": 0, "projected": 12.98 },
           { "name": "T.J. Hockenson", "pos": "TE", "slot": "TE", "points": 0, "projected": 12.14 },
-          { "name": "Chig Okonkwo", "pos": "TE", "slot": "FLEX", "points": 0, "projected": 9.66 },
+          { "name": "Josh Cameron", "pos": "WR", "slot": "FLEX", "points": 0, "projected": 10.85 },
           { "name": "Steelers D/ST", "pos": "D/ST", "slot": "D/ST", "points": 0, "projected": 6.27 },
           { "name": "Drew Stevens", "pos": "K", "slot": "K", "points": 0, "projected": 10.78 }
         ],
@@ -232,7 +232,7 @@
           { "name": "Kyle Pitts Sr.", "pos": "TE", "slot": "BE", "points": 0, "projected": 8.37 },
           { "name": "Kyle Monangai", "pos": "RB", "slot": "BE", "points": 0, "projected": 8.75 },
           { "name": "Kaelon Black", "pos": "RB", "slot": "BE", "points": 0, "projected": 6.88 },
-          { "name": "Josh Cameron", "pos": "WR", "slot": "BE", "points": 0, "projected": 10.85 }
+          { "name": "Chig Okonkwo", "pos": "TE", "slot": "BE", "points": 0, "projected": 9.66 }
         ]
       }
     },
@@ -376,11 +376,11 @@
       "pointsAgainst": 1335.6,
       "streakType": "WIN",
       "streakLength": 3,
-      "moves": { "acquisitions": 10, "drops": 9, "trades": 0 },
+      "moves": { "acquisitions": 11, "drops": 10, "trades": 0 },
       "roster": {
         "ir": [{ "name": "Davante Adams", "pos": "WR" }],
         "emptyStarters": [],
-        "badStarters": [{ "name": "Matt Gay", "pos": "K", "slot": "K", "why": "BYE" }],
+        "badStarters": [],
         "starters": [
           { "name": "Dak Prescott", "pos": "QB", "slot": "QB", "points": 0, "projected": 21.47 },
           { "name": "Tony Pollard", "pos": "RB", "slot": "RB", "points": 0, "projected": 17.61 },
@@ -390,14 +390,14 @@
           { "name": "Travis Kelce", "pos": "TE", "slot": "TE", "points": 0, "projected": 11.35 },
           { "name": "Caleb Douglas", "pos": "WR", "slot": "FLEX", "points": 0, "projected": 9.62 },
           { "name": "Vikings D/ST", "pos": "D/ST", "slot": "D/ST", "points": 0, "projected": 6.47 },
-          { "name": "Matt Gay", "pos": "K", "slot": "K", "points": 0, "projected": 0 }
+          { "name": "Dominic Zvada", "pos": "K", "slot": "K", "points": 0, "projected": 10.32 }
         ],
         "bench": [
           { "name": "Jonathan Taylor", "pos": "RB", "slot": "BE", "points": 0, "projected": 0 },
           { "name": "Jeremiyah Love", "pos": "RB", "slot": "BE", "points": 0, "projected": 0 },
           { "name": "Jared Goff", "pos": "QB", "slot": "BE", "points": 0, "projected": 23.78 },
+          { "name": "Matt Gay", "pos": "K", "slot": "BE", "points": 0, "projected": 0 },
           { "name": "Tre Tucker", "pos": "WR", "slot": "BE", "points": 0, "projected": 0 },
-          { "name": "DeMario Douglas", "pos": "WR", "slot": "BE", "points": 0, "projected": 7.81 },
           { "name": "Michael Mayer", "pos": "TE", "slot": "BE", "points": 0, "projected": 0 },
           { "name": "Bears D/ST", "pos": "D/ST", "slot": "BE", "points": 0, "projected": 4.24 }
         ]
@@ -502,7 +502,7 @@
       "pointsAgainst": 1484.88,
       "streakType": "WIN",
       "streakLength": 4,
-      "moves": { "acquisitions": 41, "drops": 39, "trades": 1 },
+      "moves": { "acquisitions": 42, "drops": 40, "trades": 1 },
       "roster": {
         "ir": [{ "name": "RJ Harvey", "pos": "RB" }],
         "emptyStarters": [],
@@ -525,7 +525,7 @@
           { "name": "KC Concepcion", "pos": "WR", "slot": "BE", "points": 0, "projected": 10.27 },
           { "name": "Packers D/ST", "pos": "D/ST", "slot": "BE", "points": 0, "projected": 7.34 },
           { "name": "Konata Mumpfield", "pos": "WR", "slot": "BE", "points": 0, "projected": 8.4 },
-          { "name": "Brian Thomas Jr.", "pos": "WR", "slot": "BE", "points": 0, "projected": 7.86 }
+          { "name": "Chimere Dike", "pos": "WR", "slot": "BE", "points": 0, "projected": 9.8 }
         ]
       }
     }
@@ -1112,7 +1112,7 @@
       "playoff": false,
       "bracket": "NONE",
       "home": { "teamId": 6, "points": 0, "projected": 122.77 },
-      "away": { "teamId": 5, "points": 0, "projected": 120.38 },
+      "away": { "teamId": 5, "points": 0, "projected": 121.58 },
       "winner": "undecided"
     },
     {
@@ -1127,7 +1127,7 @@
       "week": 13,
       "playoff": false,
       "bracket": "NONE",
-      "home": { "teamId": 9, "points": 0, "projected": 109.81 },
+      "home": { "teamId": 9, "points": 0, "projected": 120.14 },
       "away": { "teamId": 12, "points": 0, "projected": 138.79 },
       "winner": "undecided"
     },
