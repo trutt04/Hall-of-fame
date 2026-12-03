@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "espn",
-  "generatedAt": "2026-12-03T09:44:36Z",
+  "generatedAt": "2026-12-03T15:27:28Z",
   "league": {
     "id": 70578866,
     "name": "Dan's Real Cool League",
@@ -117,35 +117,30 @@
       "pointsAgainst": 1400.02,
       "streakType": "WIN",
       "streakLength": 2,
-      "moves": { "acquisitions": 15, "drops": 15, "trades": 0 },
+      "moves": { "acquisitions": 19, "drops": 19, "trades": 0 },
       "roster": {
         "ir": [],
         "emptyStarters": [],
-        "badStarters": [
-          { "name": "Deshaun Watson", "pos": "QB", "slot": "QB", "why": "IR" },
-          { "name": "Derrick Henry", "pos": "RB", "slot": "RB", "why": "BYE" },
-          { "name": "Zay Flowers", "pos": "WR", "slot": "WR", "why": "BYE" },
-          { "name": "Jets D/ST", "pos": "D/ST", "slot": "D/ST", "why": "BYE" }
-        ],
+        "badStarters": [],
         "starters": [
-          { "name": "Deshaun Watson", "pos": "QB", "slot": "QB", "points": 0, "projected": 0 },
+          { "name": "Bryce Young", "pos": "QB", "slot": "QB", "points": 0, "projected": 17.95 },
           { "name": "Saquon Barkley", "pos": "RB", "slot": "RB", "points": 0, "projected": 13.01 },
-          { "name": "Derrick Henry", "pos": "RB", "slot": "RB", "points": 0, "projected": 0 },
+          { "name": "Ameer Abdullah", "pos": "RB", "slot": "RB", "points": 0, "projected": 8.58 },
           { "name": "Tetairoa McMillan", "pos": "WR", "slot": "WR", "points": 0, "projected": 13.96 },
-          { "name": "Zay Flowers", "pos": "WR", "slot": "WR", "points": 0, "projected": 0 },
-          { "name": "Dallas Goedert", "pos": "TE", "slot": "TE", "points": 0, "projected": 0 },
-          { "name": "Brenton Strange", "pos": "TE", "slot": "FLEX", "points": 0, "projected": 9.04 },
-          { "name": "Jets D/ST", "pos": "D/ST", "slot": "D/ST", "points": 0, "projected": 0 },
+          { "name": "Tank Dell", "pos": "WR", "slot": "WR", "points": 0, "projected": 7.53 },
+          { "name": "Brenton Strange", "pos": "TE", "slot": "TE", "points": 0, "projected": 9.04 },
+          { "name": "Andrei Iosivas", "pos": "WR", "slot": "FLEX", "points": 0, "projected": 9.03 },
+          { "name": "Eagles D/ST", "pos": "D/ST", "slot": "D/ST", "points": 0, "projected": 7.27 },
           { "name": "Tyler Bass", "pos": "K", "slot": "K", "points": 0, "projected": 11.3 }
         ],
         "bench": [
+          { "name": "Derrick Henry", "pos": "RB", "slot": "BE", "points": 0, "projected": 0 },
+          { "name": "Zay Flowers", "pos": "WR", "slot": "BE", "points": 0, "projected": 0 },
           { "name": "Drake Maye", "pos": "QB", "slot": "BE", "points": 0, "projected": 0 },
-          { "name": "Jason Myers", "pos": "K", "slot": "BE", "points": 0, "projected": 8.64 },
-          { "name": "Bryce Young", "pos": "QB", "slot": "BE", "points": 0, "projected": 17.95 },
+          { "name": "Dallas Goedert", "pos": "TE", "slot": "BE", "points": 0, "projected": 0 },
           { "name": "Pat Freiermuth", "pos": "TE", "slot": "BE", "points": 0, "projected": 6.07 },
           { "name": "Rams D/ST", "pos": "D/ST", "slot": "BE", "points": 0, "projected": 5.41 },
-          { "name": "Germie Bernard", "pos": "WR", "slot": "BE", "points": 0, "projected": 7.02 },
-          { "name": "Tank Dell", "pos": "WR", "slot": "BE", "points": 0, "projected": 7.53 }
+          { "name": "Baker Mayfield", "pos": "QB", "slot": "BE", "points": 0, "projected": 20.44 }
         ]
       }
     },
@@ -1133,7 +1128,7 @@
       "playoff": false,
       "bracket": "NONE",
       "home": { "teamId": 1, "points": 0, "projected": 128.05 },
-      "away": { "teamId": 3, "points": 0, "projected": 47.31 },
+      "away": { "teamId": 3, "points": 0, "projected": 97.67 },
       "winner": "undecided"
     },
     {
