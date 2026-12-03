@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "espn",
-  "generatedAt": "2026-12-03T03:37:14Z",
+  "generatedAt": "2026-12-03T09:44:36Z",
   "league": {
     "id": 70578866,
     "name": "Dan's Real Cool League",
@@ -164,32 +164,29 @@
       "pointsAgainst": 1540.28,
       "streakType": "LOSS",
       "streakLength": 2,
-      "moves": { "acquisitions": 12, "drops": 12, "trades": 0 },
+      "moves": { "acquisitions": 13, "drops": 13, "trades": 0 },
       "roster": {
         "ir": [],
         "emptyStarters": [],
-        "badStarters": [
-          { "name": "Ashton Jeanty", "pos": "RB", "slot": "RB", "why": "BYE" },
-          { "name": "Tyler Warren", "pos": "TE", "slot": "TE", "why": "BYE" }
-        ],
+        "badStarters": [],
         "starters": [
           { "name": "Josh Allen", "pos": "QB", "slot": "QB", "points": 0, "projected": 23.94 },
           { "name": "Christian McCaffrey", "pos": "RB", "slot": "RB", "points": 0, "projected": 19.66 },
-          { "name": "Ashton Jeanty", "pos": "RB", "slot": "RB", "points": 0, "projected": 0 },
+          { "name": "Jacory Croskey-Merritt", "pos": "RB", "slot": "RB", "points": 0, "projected": 12.81 },
           { "name": "Rome Odunze", "pos": "WR", "slot": "WR", "points": 0, "projected": 12.07 },
           { "name": "Stefon Diggs", "pos": "WR", "slot": "WR", "points": 0, "projected": 13.88 },
-          { "name": "Tyler Warren", "pos": "TE", "slot": "TE", "points": 0, "projected": 0 },
-          { "name": "Jacory Croskey-Merritt", "pos": "RB", "slot": "FLEX", "points": 0, "projected": 12.81 },
+          { "name": "Cade Otton", "pos": "TE", "slot": "TE", "points": 0, "projected": 8.12 },
+          { "name": "Emeka Egbuka", "pos": "WR", "slot": "FLEX", "points": 0, "projected": 11.85 },
           { "name": "Seahawks D/ST", "pos": "D/ST", "slot": "D/ST", "points": 0, "projected": 5.15 },
           { "name": "Brandon Aubrey", "pos": "K", "slot": "K", "points": 0, "projected": 10.2 }
         ],
         "bench": [
-          { "name": "Emeka Egbuka", "pos": "WR", "slot": "BE", "points": 0, "projected": 11.85 },
+          { "name": "Ashton Jeanty", "pos": "RB", "slot": "BE", "points": 0, "projected": 0 },
+          { "name": "Tyler Warren", "pos": "TE", "slot": "BE", "points": 0, "projected": 0 },
           { "name": "Keenan Allen", "pos": "WR", "slot": "BE", "points": 0, "projected": 6.74 },
           { "name": "Alvin Kamara", "pos": "RB", "slot": "BE", "points": 0, "projected": 4.11 },
           { "name": "Devaughn Vele", "pos": "WR", "slot": "BE", "points": 0, "projected": 8.21 },
           { "name": "J.J. McCarthy", "pos": "QB", "slot": "BE", "points": 0, "projected": 18.56 },
-          { "name": "Mark Andrews", "pos": "TE", "slot": "BE", "points": 0, "projected": 0 },
           { "name": "Khalil Shakir", "pos": "WR", "slot": "BE", "points": 0, "projected": 10.54 }
         ]
       }
@@ -1120,7 +1117,7 @@
       "playoff": false,
       "bracket": "NONE",
       "home": { "teamId": 2, "points": 0, "projected": 122.47 },
-      "away": { "teamId": 4, "points": 0, "projected": 97.7 },
+      "away": { "teamId": 4, "points": 0, "projected": 117.68 },
       "winner": "undecided"
     },
     {
