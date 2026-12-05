@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "espn",
-  "generatedAt": "2026-12-04T21:52:51Z",
+  "generatedAt": "2026-12-05T01:21:34Z",
   "league": {
     "id": 70578866,
     "name": "Dan's Real Cool League",
@@ -159,7 +159,7 @@
       "pointsAgainst": 1540.28,
       "streakType": "LOSS",
       "streakLength": 2,
-      "moves": { "acquisitions": 15, "drops": 15, "trades": 0 },
+      "moves": { "acquisitions": 16, "drops": 16, "trades": 0 },
       "roster": {
         "ir": [],
         "emptyStarters": [],
@@ -171,16 +171,16 @@
           { "name": "Rome Odunze", "pos": "WR", "slot": "WR", "points": 0, "projected": 12.07 },
           { "name": "Stefon Diggs", "pos": "WR", "slot": "WR", "points": 0, "projected": 13.69 },
           { "name": "Hunter Henry", "pos": "TE", "slot": "TE", "points": 0, "projected": 7.49 },
-          { "name": "Emeka Egbuka", "pos": "WR", "slot": "FLEX", "points": 0, "projected": 11.9 },
+          { "name": "Devin Singletary", "pos": "RB", "slot": "FLEX", "points": 0, "projected": 13.19 },
           { "name": "Bengals D/ST", "pos": "D/ST", "slot": "D/ST", "points": 0, "projected": 7.45 },
           { "name": "Brandon Aubrey", "pos": "K", "slot": "K", "points": 0, "projected": 10.19 }
         ],
         "bench": [
           { "name": "Ashton Jeanty", "pos": "RB", "slot": "BE", "points": 0, "projected": 0 },
+          { "name": "Emeka Egbuka", "pos": "WR", "slot": "BE", "points": 0, "projected": 11.9 },
           { "name": "Tyler Warren", "pos": "TE", "slot": "BE", "points": 0, "projected": 0 },
           { "name": "Seahawks D/ST", "pos": "D/ST", "slot": "BE", "points": 0, "projected": 5.22 },
           { "name": "Alvin Kamara", "pos": "RB", "slot": "BE", "points": 0, "projected": 4.11 },
-          { "name": "Devaughn Vele", "pos": "WR", "slot": "BE", "points": 0, "projected": 8.21 },
           { "name": "J.J. McCarthy", "pos": "QB", "slot": "BE", "points": 0, "projected": 18.57 },
           { "name": "Khalil Shakir", "pos": "WR", "slot": "BE", "points": 0, "projected": 10.55 }
         ]
@@ -1112,7 +1112,7 @@
       "playoff": false,
       "bracket": "NONE",
       "home": { "teamId": 2, "points": 9.2, "projected": 132.07 },
-      "away": { "teamId": 4, "points": 0, "projected": 119.83 },
+      "away": { "teamId": 4, "points": 0, "projected": 121.11 },
       "winner": "undecided"
     },
     {
