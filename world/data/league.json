@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "espn",
-  "generatedAt": "2026-12-05T15:47:11Z",
+  "generatedAt": "2026-12-05T16:50:14Z",
   "league": {
     "id": 70578866,
     "name": "Dan's Real Cool League",
@@ -494,7 +494,7 @@
       "pointsAgainst": 1484.88,
       "streakType": "WIN",
       "streakLength": 4,
-      "moves": { "acquisitions": 44, "drops": 42, "trades": 1 },
+      "moves": { "acquisitions": 45, "drops": 43, "trades": 1 },
       "roster": {
         "ir": [{ "name": "A.J. Brown", "pos": "WR" }],
         "emptyStarters": [],
@@ -517,7 +517,7 @@
           { "name": "KC Concepcion", "pos": "WR", "slot": "BE", "points": 0, "projected": 10.26 },
           { "name": "Packers D/ST", "pos": "D/ST", "slot": "BE", "points": 0, "projected": 7.35 },
           { "name": "Konata Mumpfield", "pos": "WR", "slot": "BE", "points": 6.3, "projected": 8.4 },
-          { "name": "Tank Bigsby", "pos": "RB", "slot": "BE", "points": 0, "projected": 0 }
+          { "name": "Keenan Allen", "pos": "WR", "slot": "BE", "points": 0, "projected": 9.87 }
         ]
       }
     }
