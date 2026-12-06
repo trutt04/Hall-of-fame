@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "espn",
-  "generatedAt": "2026-12-06T01:07:24Z",
+  "generatedAt": "2026-12-06T05:03:47Z",
   "league": {
     "id": 70578866,
     "name": "Dan's Real Cool League",
@@ -420,13 +420,13 @@
           { "name": "Kenneth Walker III", "pos": "RB", "slot": "RB", "points": 19, "projected": 18.73 },
           { "name": "D'Andre Swift", "pos": "RB", "slot": "RB", "points": 0, "projected": 14.22 },
           { "name": "Jaxon Smith-Njigba", "pos": "WR", "slot": "WR", "points": 0, "projected": 25.43 },
-          { "name": "Luther Burden III", "pos": "WR", "slot": "WR", "points": 0, "projected": 11.86 },
+          { "name": "Christian Watson", "pos": "WR", "slot": "WR", "points": 0, "projected": 14.98 },
           { "name": "Trey McBride", "pos": "TE", "slot": "TE", "points": 0, "projected": 15.48 },
           { "name": "Josh Jacobs", "pos": "RB", "slot": "FLEX", "points": 0, "projected": 13.77 },
           { "name": "Commanders D/ST", "pos": "D/ST", "slot": "D/ST", "points": 0, "projected": 5.33 }
         ],
         "bench": [
-          { "name": "Christian Watson", "pos": "WR", "slot": "BE", "points": 0, "projected": 14.98 },
+          { "name": "Luther Burden III", "pos": "WR", "slot": "BE", "points": 0, "projected": 11.86 },
           { "name": "Patrick Mahomes", "pos": "QB", "slot": "BE", "points": 14.2, "projected": 17.55 },
           { "name": "Dalton Kincaid", "pos": "TE", "slot": "BE", "points": 0, "projected": 8.1 },
           { "name": "Emmett Johnson", "pos": "RB", "slot": "BE", "points": 6, "projected": 7.02 },
@@ -1144,7 +1144,7 @@
       "playoff": false,
       "bracket": "NONE",
       "home": { "teamId": 11, "points": 0, "projected": 106.87 },
-      "away": { "teamId": 10, "points": 19, "projected": 131.29 },
+      "away": { "teamId": 10, "points": 19, "projected": 134.41 },
       "winner": "undecided"
     },
     {
