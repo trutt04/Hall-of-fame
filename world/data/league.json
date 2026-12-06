@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "espn",
-  "generatedAt": "2026-12-06T05:03:47Z",
+  "generatedAt": "2026-12-06T05:59:36Z",
   "league": {
     "id": 70578866,
     "name": "Dan's Real Cool League",
@@ -410,10 +410,10 @@
       "pointsAgainst": 1497.66,
       "streakType": "WIN",
       "streakLength": 1,
-      "moves": { "acquisitions": 21, "drops": 21, "trades": 0 },
+      "moves": { "acquisitions": 22, "drops": 22, "trades": 0 },
       "roster": {
         "ir": [{ "name": "Tyrone Tracy Jr.", "pos": "RB" }],
-        "emptyStarters": ["K"],
+        "emptyStarters": [],
         "badStarters": [],
         "starters": [
           { "name": "Jayden Daniels", "pos": "QB", "slot": "QB", "points": 0, "projected": 26.2 },
@@ -423,7 +423,8 @@
           { "name": "Christian Watson", "pos": "WR", "slot": "WR", "points": 0, "projected": 14.98 },
           { "name": "Trey McBride", "pos": "TE", "slot": "TE", "points": 0, "projected": 15.48 },
           { "name": "Josh Jacobs", "pos": "RB", "slot": "FLEX", "points": 0, "projected": 13.77 },
-          { "name": "Commanders D/ST", "pos": "D/ST", "slot": "D/ST", "points": 0, "projected": 5.33 }
+          { "name": "Commanders D/ST", "pos": "D/ST", "slot": "D/ST", "points": 0, "projected": 5.33 },
+          { "name": "Trey Smack", "pos": "K", "slot": "K", "points": 0, "projected": 8.11 }
         ],
         "bench": [
           { "name": "Luther Burden III", "pos": "WR", "slot": "BE", "points": 0, "projected": 11.86 },
@@ -431,7 +432,6 @@
           { "name": "Dalton Kincaid", "pos": "TE", "slot": "BE", "points": 0, "projected": 8.1 },
           { "name": "Emmett Johnson", "pos": "RB", "slot": "BE", "points": 6, "projected": 7.02 },
           { "name": "Ollie Gordon II", "pos": "RB", "slot": "BE", "points": 0, "projected": 13.9 },
-          { "name": "Jadarian Price", "pos": "RB", "slot": "BE", "points": 0, "projected": 0 },
           { "name": "Josh Downs", "pos": "WR", "slot": "BE", "points": 16.6, "projected": 7.3 },
           { "name": "Brandon Aiyuk", "pos": "WR", "slot": "BE", "points": 0, "projected": null }
         ]
@@ -1144,7 +1144,7 @@
       "playoff": false,
       "bracket": "NONE",
       "home": { "teamId": 11, "points": 0, "projected": 106.87 },
-      "away": { "teamId": 10, "points": 19, "projected": 134.41 },
+      "away": { "teamId": 10, "points": 19, "projected": 142.52 },
       "winner": "undecided"
     },
     {
