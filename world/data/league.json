@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "espn",
-  "generatedAt": "2026-12-06T12:57:12Z",
+  "generatedAt": "2026-12-06T14:02:11Z",
   "league": {
     "id": 70578866,
     "name": "Dan's Real Cool League",
@@ -289,7 +289,7 @@
       "roster": {
         "ir": [],
         "emptyStarters": [],
-        "badStarters": [{ "name": "Antonio Williams", "pos": "WR", "slot": "FLEX", "why": "OUT" }],
+        "badStarters": [],
         "starters": [
           { "name": "Kirk Cousins", "pos": "QB", "slot": "QB", "points": 0, "projected": 19.45 },
           { "name": "Kyren Williams", "pos": "RB", "slot": "RB", "points": 2.5, "projected": 16.28 },
@@ -297,7 +297,7 @@
           { "name": "Amon-Ra St. Brown", "pos": "WR", "slot": "WR", "points": 0, "projected": 19.11 },
           { "name": "Ladd McConkey", "pos": "WR", "slot": "WR", "points": 0, "projected": 10.96 },
           { "name": "AJ Barner", "pos": "TE", "slot": "TE", "points": 0, "projected": 9.56 },
-          { "name": "Antonio Williams", "pos": "WR", "slot": "FLEX", "points": 0, "projected": 0 },
+          { "name": "Jakobi Meyers", "pos": "WR", "slot": "FLEX", "points": 0, "projected": 12.65 },
           { "name": "Panthers D/ST", "pos": "D/ST", "slot": "D/ST", "points": 0, "projected": 4.69 },
           { "name": "Ka'imi Fairbairn", "pos": "K", "slot": "K", "points": 0, "projected": 8.24 }
         ],
@@ -305,8 +305,8 @@
           { "name": "Brock Bowers", "pos": "TE", "slot": "BE", "points": 0, "projected": 0 },
           { "name": "Rico Dowdle", "pos": "RB", "slot": "BE", "points": 0, "projected": 7.89 },
           { "name": "Rachaad White", "pos": "RB", "slot": "BE", "points": 0, "projected": 4.87 },
-          { "name": "Jakobi Meyers", "pos": "WR", "slot": "BE", "points": 0, "projected": 12.65 },
           { "name": "Xavier Worthy", "pos": "WR", "slot": "BE", "points": 8.5, "projected": 6.09 },
+          { "name": "Antonio Williams", "pos": "WR", "slot": "BE", "points": 0, "projected": 0 },
           { "name": "Adonai Mitchell", "pos": "WR", "slot": "BE", "points": 0, "projected": 0 },
           { "name": "Fernando Mendoza", "pos": "QB", "slot": "BE", "points": 0, "projected": 0 }
         ]
@@ -1136,7 +1136,7 @@
       "playoff": false,
       "bracket": "NONE",
       "home": { "teamId": 8, "points": 0, "projected": 115.73 },
-      "away": { "teamId": 7, "points": 16.5, "projected": 88.51 },
+      "away": { "teamId": 7, "points": 16.5, "projected": 101.16 },
       "winner": "undecided"
     },
     {
