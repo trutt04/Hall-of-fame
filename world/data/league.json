@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "espn",
-  "generatedAt": "2026-12-08T09:06:22Z",
+  "generatedAt": "2026-12-08T10:15:47Z",
   "league": {
     "id": 70578866,
     "name": "Dan's Real Cool League",
@@ -414,22 +414,22 @@
       "roster": {
         "ir": [{ "name": "Tyrone Tracy Jr.", "pos": "RB" }],
         "emptyStarters": [],
-        "badStarters": [{ "name": "Trey McBride", "pos": "TE", "slot": "TE", "why": "BYE" }],
+        "badStarters": [],
         "starters": [
-          { "name": "Jayden Daniels", "pos": "QB", "slot": "QB", "points": 0, "projected": 20.87 },
+          { "name": "Patrick Mahomes", "pos": "QB", "slot": "QB", "points": 0, "projected": 21.37 },
           { "name": "Kenneth Walker III", "pos": "RB", "slot": "RB", "points": 0, "projected": 22.55 },
           { "name": "D'Andre Swift", "pos": "RB", "slot": "RB", "points": 0, "projected": 15.47 },
           { "name": "Jaxon Smith-Njigba", "pos": "WR", "slot": "WR", "points": 0, "projected": 22.44 },
           { "name": "Christian Watson", "pos": "WR", "slot": "WR", "points": 0, "projected": 14.62 },
-          { "name": "Trey McBride", "pos": "TE", "slot": "TE", "points": 0, "projected": 0 },
+          { "name": "Dalton Kincaid", "pos": "TE", "slot": "TE", "points": 0, "projected": 7.62 },
           { "name": "Josh Jacobs", "pos": "RB", "slot": "FLEX", "points": 0, "projected": 15.81 },
           { "name": "Commanders D/ST", "pos": "D/ST", "slot": "D/ST", "points": 0, "projected": 4.75 },
           { "name": "Trey Smack", "pos": "K", "slot": "K", "points": 0, "projected": 9.18 }
         ],
         "bench": [
+          { "name": "Trey McBride", "pos": "TE", "slot": "BE", "points": 0, "projected": 0 },
           { "name": "Luther Burden III", "pos": "WR", "slot": "BE", "points": 0, "projected": 12.79 },
-          { "name": "Patrick Mahomes", "pos": "QB", "slot": "BE", "points": 0, "projected": 21.37 },
-          { "name": "Dalton Kincaid", "pos": "TE", "slot": "BE", "points": 0, "projected": 7.62 },
+          { "name": "Jayden Daniels", "pos": "QB", "slot": "BE", "points": 0, "projected": 20.87 },
           { "name": "Emmett Johnson", "pos": "RB", "slot": "BE", "points": 0, "projected": 6.61 },
           { "name": "Ollie Gordon II", "pos": "RB", "slot": "BE", "points": 0, "projected": 14.23 },
           { "name": "Josh Downs", "pos": "WR", "slot": "BE", "points": 0, "projected": 11.07 },
@@ -1183,7 +1183,7 @@
       "week": 14,
       "playoff": false,
       "bracket": "NONE",
-      "home": { "teamId": 10, "points": 0, "projected": 125.69 },
+      "home": { "teamId": 10, "points": 0, "projected": 133.81 },
       "away": { "teamId": 1, "points": 0, "projected": 128.88 },
       "winner": "undecided"
     },
