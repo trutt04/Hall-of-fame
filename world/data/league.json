@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "espn",
-  "generatedAt": "2026-12-08T04:04:09Z",
+  "generatedAt": "2026-12-08T04:11:22Z",
   "league": {
     "id": 70578866,
     "name": "Dan's Real Cool League",
@@ -1103,8 +1103,8 @@
       "week": 13,
       "playoff": false,
       "bracket": "NONE",
-      "home": { "teamId": 6, "points": 107.9, "projected": 108.39 },
-      "away": { "teamId": 5, "points": 116.02, "projected": 116.69 },
+      "home": { "teamId": 6, "points": 107.9, "projected": 107.9 },
+      "away": { "teamId": 5, "points": 116.02, "projected": 116.02 },
       "winner": "undecided"
     },
     {
@@ -1112,14 +1112,14 @@
       "playoff": false,
       "bracket": "NONE",
       "home": { "teamId": 2, "points": 108.14, "projected": 108.14 },
-      "away": { "teamId": 4, "points": 133.78, "projected": 134.11 },
+      "away": { "teamId": 4, "points": 133.78, "projected": 133.78 },
       "winner": "undecided"
     },
     {
       "week": 13,
       "playoff": false,
       "bracket": "NONE",
-      "home": { "teamId": 9, "points": 100.52, "projected": 101 },
+      "home": { "teamId": 9, "points": 100.52, "projected": 100.52 },
       "away": { "teamId": 12, "points": 143.06, "projected": 143.06 },
       "winner": "undecided"
     },
@@ -1135,16 +1135,16 @@
       "week": 13,
       "playoff": false,
       "bracket": "NONE",
-      "home": { "teamId": 8, "points": 80.88, "projected": 81.84 },
-      "away": { "teamId": 7, "points": 114.38, "projected": 114.69 },
+      "home": { "teamId": 8, "points": 80.88, "projected": 80.88 },
+      "away": { "teamId": 7, "points": 114.38, "projected": 114.38 },
       "winner": "undecided"
     },
     {
       "week": 13,
       "playoff": false,
       "bracket": "NONE",
-      "home": { "teamId": 11, "points": 131.42, "projected": 131.95 },
-      "away": { "teamId": 10, "points": 94.5, "projected": 95.31 },
+      "home": { "teamId": 11, "points": 131.42, "projected": 131.42 },
+      "away": { "teamId": 10, "points": 94.5, "projected": 94.5 },
       "winner": "undecided"
     },
     {
