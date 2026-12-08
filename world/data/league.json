@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "espn",
-  "generatedAt": "2026-12-08T13:20:48Z",
+  "generatedAt": "2026-12-08T15:04:11Z",
   "league": {
     "id": 70578866,
     "name": "Dan's Real Cool League",
@@ -464,17 +464,17 @@
           { "name": "Carnell Tate", "pos": "WR", "slot": "WR", "points": 0, "projected": 15.45 },
           { "name": "Xavier Hutchinson", "pos": "WR", "slot": "WR", "points": 0, "projected": 8.51 },
           { "name": "Sam LaPorta", "pos": "TE", "slot": "TE", "points": 0, "projected": 11.24 },
-          { "name": "Courtland Sutton", "pos": "WR", "slot": "FLEX", "points": 0, "projected": 6.67 },
+          { "name": "Tee Higgins", "pos": "WR", "slot": "FLEX", "points": 0, "projected": 13.51 },
           { "name": "Buccaneers D/ST", "pos": "D/ST", "slot": "D/ST", "points": 0, "projected": 6.41 },
           { "name": "Chris Boswell", "pos": "K", "slot": "K", "points": 0, "projected": 8.97 }
         ],
         "bench": [
-          { "name": "Tee Higgins", "pos": "WR", "slot": "BE", "points": 0, "projected": 13.51 },
           { "name": "Cam Skattebo", "pos": "RB", "slot": "BE", "points": 0, "projected": 8.85 },
           { "name": "Matthew Stafford", "pos": "QB", "slot": "BE", "points": 0, "projected": 15.91 },
           { "name": "Jaguars D/ST", "pos": "D/ST", "slot": "BE", "points": 0, "projected": 7.02 },
           { "name": "Mack Hollins", "pos": "WR", "slot": "BE", "points": 0, "projected": 8.86 },
           { "name": "Tutu Atwell", "pos": "WR", "slot": "BE", "points": 0, "projected": 3.47 },
+          { "name": "Courtland Sutton", "pos": "WR", "slot": "BE", "points": 0, "projected": 6.67 },
           { "name": "Justice Hill", "pos": "RB", "slot": "BE", "points": 0, "projected": 10.43 }
         ]
       }
@@ -1191,7 +1191,7 @@
       "week": 14,
       "playoff": false,
       "bracket": "NONE",
-      "home": { "teamId": 11, "points": 0, "projected": 99.95 },
+      "home": { "teamId": 11, "points": 0, "projected": 106.79 },
       "away": { "teamId": 8, "points": 0, "projected": 104.77 },
       "winner": "undecided"
     }
