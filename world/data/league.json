@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "espn",
-  "generatedAt": "2026-12-08T17:55:55Z",
+  "generatedAt": "2026-12-09T07:47:47Z",
   "league": {
     "id": 70578866,
     "name": "Dan's Real Cool League",
@@ -370,28 +370,28 @@
       "streakLength": 1,
       "moves": { "acquisitions": 12, "drops": 11, "trades": 0 },
       "roster": {
-        "ir": [{ "name": "Davante Adams", "pos": "WR" }],
+        "ir": [{ "name": "Jeremiyah Love", "pos": "RB" }],
         "emptyStarters": [],
-        "badStarters": [{ "name": "George Pickens", "pos": "WR", "slot": "WR", "why": "BYE" }],
+        "badStarters": [],
         "starters": [
           { "name": "Jared Goff", "pos": "QB", "slot": "QB", "points": 0, "projected": 26.49 },
+          { "name": "Jonathan Taylor", "pos": "RB", "slot": "RB", "points": 0, "projected": 17.6 },
           { "name": "Tony Pollard", "pos": "RB", "slot": "RB", "points": 0, "projected": 17.44 },
-          { "name": "Aaron Jones Sr.", "pos": "RB", "slot": "RB", "points": 0, "projected": 10.87 },
-          { "name": "George Pickens", "pos": "WR", "slot": "WR", "points": 0, "projected": 0 },
           { "name": "Matthew Golden", "pos": "WR", "slot": "WR", "points": 0, "projected": 16.98 },
+          { "name": "Caleb Douglas", "pos": "WR", "slot": "WR", "points": 0, "projected": 10.58 },
           { "name": "Travis Kelce", "pos": "TE", "slot": "TE", "points": 0, "projected": 11.06 },
           { "name": "Malachi Fields", "pos": "WR", "slot": "FLEX", "points": 0, "projected": 9.64 },
           { "name": "Vikings D/ST", "pos": "D/ST", "slot": "D/ST", "points": 0, "projected": 7.81 },
-          { "name": "Dominic Zvada", "pos": "K", "slot": "K", "points": 0, "projected": 8.71 }
+          { "name": "Matt Gay", "pos": "K", "slot": "K", "points": 0, "projected": 9.2 }
         ],
         "bench": [
-          { "name": "Jonathan Taylor", "pos": "RB", "slot": "BE", "points": 0, "projected": 17.6 },
-          { "name": "Jeremiyah Love", "pos": "RB", "slot": "BE", "points": 0, "projected": 0 },
+          { "name": "George Pickens", "pos": "WR", "slot": "BE", "points": 0, "projected": 0 },
+          { "name": "Davante Adams", "pos": "WR", "slot": "BE", "points": 0, "projected": 0 },
           { "name": "Dak Prescott", "pos": "QB", "slot": "BE", "points": 0, "projected": 0 },
-          { "name": "Matt Gay", "pos": "K", "slot": "BE", "points": 0, "projected": 9.2 },
+          { "name": "Aaron Jones Sr.", "pos": "RB", "slot": "BE", "points": 0, "projected": 10.87 },
           { "name": "Tre Tucker", "pos": "WR", "slot": "BE", "points": 0, "projected": 8.39 },
           { "name": "Michael Mayer", "pos": "TE", "slot": "BE", "points": 0, "projected": 6.19 },
-          { "name": "Caleb Douglas", "pos": "WR", "slot": "BE", "points": 0, "projected": 10.58 }
+          { "name": "Dominic Zvada", "pos": "K", "slot": "BE", "points": 0, "projected": 8.71 }
         ]
       }
     },
@@ -1176,7 +1176,7 @@
       "playoff": false,
       "bracket": "NONE",
       "home": { "teamId": 7, "points": 0, "projected": 118.33 },
-      "away": { "teamId": 9, "points": 0, "projected": 109 },
+      "away": { "teamId": 9, "points": 0, "projected": 126.8 },
       "winner": "undecided"
     },
     {
