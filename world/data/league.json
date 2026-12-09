@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "espn",
-  "generatedAt": "2026-12-09T09:55:09Z",
+  "generatedAt": "2026-12-09T11:42:09Z",
   "league": {
     "id": 70578866,
     "name": "Dan's Real Cool League",
@@ -507,7 +507,7 @@
           { "name": "Justin Jefferson", "pos": "WR", "slot": "WR", "points": 0, "projected": 20.27 },
           { "name": "George Kittle", "pos": "TE", "slot": "TE", "points": 0, "projected": 13.65 },
           { "name": "Rhamondre Stevenson", "pos": "RB", "slot": "FLEX", "points": 0, "projected": 16.8 },
-          { "name": "49ers D/ST", "pos": "D/ST", "slot": "D/ST", "points": 0, "projected": 6.05 },
+          { "name": "Bears D/ST", "pos": "D/ST", "slot": "D/ST", "points": 0, "projected": 8.43 },
           { "name": "Will Reichard", "pos": "K", "slot": "K", "points": 0, "projected": 10.28 }
         ],
         "bench": [
@@ -515,9 +515,9 @@
           { "name": "RJ Harvey", "pos": "RB", "slot": "BE", "points": 0, "projected": 11.13 },
           { "name": "Jalen Coker", "pos": "WR", "slot": "BE", "points": 0, "projected": 11.26 },
           { "name": "KC Concepcion", "pos": "WR", "slot": "BE", "points": 0, "projected": 11.87 },
+          { "name": "49ers D/ST", "pos": "D/ST", "slot": "BE", "points": 0, "projected": 6.05 },
           { "name": "Packers D/ST", "pos": "D/ST", "slot": "BE", "points": 0, "projected": 4.61 },
-          { "name": "Keenan Allen", "pos": "WR", "slot": "BE", "points": 0, "projected": 8.46 },
-          { "name": "Bears D/ST", "pos": "D/ST", "slot": "BE", "points": 0, "projected": 8.43 }
+          { "name": "Keenan Allen", "pos": "WR", "slot": "BE", "points": 0, "projected": 8.46 }
         ]
       }
     }
@@ -1159,7 +1159,7 @@
       "week": 14,
       "playoff": false,
       "bracket": "NONE",
-      "home": { "teamId": 12, "points": 0, "projected": 139.95 },
+      "home": { "teamId": 12, "points": 0, "projected": 142.33 },
       "away": { "teamId": 6, "points": 0, "projected": 108.84 },
       "winner": "undecided"
     },
