@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "espn",
-  "generatedAt": "2026-12-10T01:42:07Z",
+  "generatedAt": "2026-12-10T03:44:14Z",
   "league": {
     "id": 70578866,
     "name": "Dan's Real Cool League",
@@ -123,24 +123,24 @@
         "emptyStarters": [],
         "badStarters": [],
         "starters": [
-          { "name": "Baker Mayfield", "pos": "QB", "slot": "QB", "points": 0, "projected": 17.89 },
+          { "name": "Bryce Young", "pos": "QB", "slot": "QB", "points": 0, "projected": 22.23 },
           { "name": "Saquon Barkley", "pos": "RB", "slot": "RB", "points": 0, "projected": 13.64 },
           { "name": "Derrick Henry", "pos": "RB", "slot": "RB", "points": 0, "projected": 16.94 },
           { "name": "Tetairoa McMillan", "pos": "WR", "slot": "WR", "points": 0, "projected": 15.07 },
           { "name": "Zay Flowers", "pos": "WR", "slot": "WR", "points": 0, "projected": 14.43 },
           { "name": "Pat Freiermuth", "pos": "TE", "slot": "TE", "points": 0, "projected": 6.66 },
-          { "name": "Andrei Iosivas", "pos": "WR", "slot": "FLEX", "points": 0, "projected": 5.27 },
+          { "name": "Tank Dell", "pos": "WR", "slot": "FLEX", "points": 0, "projected": 8.11 },
           { "name": "Eagles D/ST", "pos": "D/ST", "slot": "D/ST", "points": 0, "projected": 5.6 },
           { "name": "Tyler Bass", "pos": "K", "slot": "K", "points": 0, "projected": 10.3 }
         ],
         "bench": [
           { "name": "Drake Maye", "pos": "QB", "slot": "BE", "points": 0, "projected": 0 },
           { "name": "Dallas Goedert", "pos": "TE", "slot": "BE", "points": 0, "projected": 7.73 },
-          { "name": "Bryce Young", "pos": "QB", "slot": "BE", "points": 0, "projected": 22.23 },
           { "name": "Rams D/ST", "pos": "D/ST", "slot": "BE", "points": 0, "projected": 4.36 },
           { "name": "Brenton Strange", "pos": "TE", "slot": "BE", "points": 0, "projected": 7.16 },
-          { "name": "Tank Dell", "pos": "WR", "slot": "BE", "points": 0, "projected": 8.11 },
-          { "name": "Ameer Abdullah", "pos": "RB", "slot": "BE", "points": 0, "projected": 0.62 }
+          { "name": "Ameer Abdullah", "pos": "RB", "slot": "BE", "points": 0, "projected": 0.62 },
+          { "name": "Andrei Iosivas", "pos": "WR", "slot": "BE", "points": 0, "projected": 5.27 },
+          { "name": "Baker Mayfield", "pos": "QB", "slot": "BE", "points": 0, "projected": 17.89 }
         ]
       }
     },
@@ -1167,7 +1167,7 @@
       "week": 14,
       "playoff": false,
       "bracket": "NONE",
-      "home": { "teamId": 3, "points": 0, "projected": 105.82 },
+      "home": { "teamId": 3, "points": 0, "projected": 112.99 },
       "away": { "teamId": 2, "points": 0, "projected": 121.88 },
       "winner": "undecided"
     },
