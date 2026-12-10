@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "espn",
-  "generatedAt": "2026-12-10T03:44:14Z",
+  "generatedAt": "2026-12-10T11:48:25Z",
   "league": {
     "id": 70578866,
     "name": "Dan's Real Cool League",
@@ -494,19 +494,19 @@
       "pointsAgainst": 1585.4,
       "streakType": "WIN",
       "streakLength": 5,
-      "moves": { "acquisitions": 47, "drops": 45, "trades": 1 },
+      "moves": { "acquisitions": 48, "drops": 46, "trades": 1 },
       "roster": {
         "ir": [{ "name": "A.J. Brown", "pos": "WR" }],
         "emptyStarters": [],
         "badStarters": [],
         "starters": [
           { "name": "Trevor Lawrence", "pos": "QB", "slot": "QB", "points": 0, "projected": 18.81 },
+          { "name": "Rhamondre Stevenson", "pos": "RB", "slot": "RB", "points": 0, "projected": 16.8 },
           { "name": "Chuba Hubbard", "pos": "RB", "slot": "RB", "points": 0, "projected": 23.13 },
-          { "name": "Jonah Coleman", "pos": "RB", "slot": "RB", "points": 0, "projected": 16.91 },
           { "name": "Malik Nabers", "pos": "WR", "slot": "WR", "points": 0, "projected": 14.05 },
           { "name": "Justin Jefferson", "pos": "WR", "slot": "WR", "points": 0, "projected": 20.27 },
           { "name": "George Kittle", "pos": "TE", "slot": "TE", "points": 0, "projected": 13.65 },
-          { "name": "Rhamondre Stevenson", "pos": "RB", "slot": "FLEX", "points": 0, "projected": 16.8 },
+          { "name": "Jonah Coleman", "pos": "RB", "slot": "FLEX", "points": 0, "projected": 16.91 },
           { "name": "Bears D/ST", "pos": "D/ST", "slot": "D/ST", "points": 0, "projected": 8.43 },
           { "name": "Will Reichard", "pos": "K", "slot": "K", "points": 0, "projected": 10.28 }
         ],
@@ -516,8 +516,8 @@
           { "name": "KC Concepcion", "pos": "WR", "slot": "BE", "points": 0, "projected": 11.85 },
           { "name": "49ers D/ST", "pos": "D/ST", "slot": "BE", "points": 0, "projected": 6.06 },
           { "name": "Packers D/ST", "pos": "D/ST", "slot": "BE", "points": 0, "projected": 4.61 },
-          { "name": "Keenan Allen", "pos": "WR", "slot": "BE", "points": 0, "projected": 8.46 },
-          { "name": "Jaylen Wright", "pos": "RB", "slot": "BE", "points": 0, "projected": 4.69 }
+          { "name": "Jaylen Wright", "pos": "RB", "slot": "BE", "points": 0, "projected": 4.69 },
+          { "name": "Shedeur Sanders", "pos": "QB", "slot": "BE", "points": 0, "projected": 19.85 }
         ]
       }
     }
