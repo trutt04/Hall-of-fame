@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "espn",
-  "generatedAt": "2026-12-11T05:38:31Z",
+  "generatedAt": "2026-12-11T13:35:22Z",
   "league": {
     "id": 70578866,
     "name": "Dan's Real Cool League",
@@ -181,7 +181,7 @@
           { "name": "Stefon Diggs", "pos": "WR", "slot": "BE", "points": 0, "projected": 10.65 },
           { "name": "J.J. McCarthy", "pos": "QB", "slot": "BE", "points": 0, "projected": 15.06 },
           { "name": "Bengals D/ST", "pos": "D/ST", "slot": "BE", "points": 0, "projected": 4.09 },
-          { "name": "Hunter Henry", "pos": "TE", "slot": "BE", "points": 7.3, "projected": 7.1 },
+          { "name": "Hunter Henry", "pos": "TE", "slot": "BE", "points": 7.3, "projected": 7.12 },
           { "name": "Darren Waller", "pos": "TE", "slot": "BE", "points": 0, "projected": 7.29 }
         ]
       }
@@ -472,7 +472,7 @@
           { "name": "Cam Skattebo", "pos": "RB", "slot": "BE", "points": 0, "projected": 8.6 },
           { "name": "Matthew Stafford", "pos": "QB", "slot": "BE", "points": 0, "projected": 15.9 },
           { "name": "Jaguars D/ST", "pos": "D/ST", "slot": "BE", "points": 0, "projected": 7.02 },
-          { "name": "Mack Hollins", "pos": "WR", "slot": "BE", "points": 3.4, "projected": 8.87 },
+          { "name": "Mack Hollins", "pos": "WR", "slot": "BE", "points": 3.4, "projected": 8.91 },
           { "name": "Tutu Atwell", "pos": "WR", "slot": "BE", "points": 0, "projected": 3.47 },
           { "name": "Courtland Sutton", "pos": "WR", "slot": "BE", "points": 0, "projected": 6.67 },
           { "name": "Justice Hill", "pos": "RB", "slot": "BE", "points": 0, "projected": 10.42 }
@@ -501,7 +501,7 @@
         "badStarters": [],
         "starters": [
           { "name": "Trevor Lawrence", "pos": "QB", "slot": "QB", "points": 0, "projected": 18.81 },
-          { "name": "Rhamondre Stevenson", "pos": "RB", "slot": "RB", "points": 7.5, "projected": 16.8 },
+          { "name": "Rhamondre Stevenson", "pos": "RB", "slot": "RB", "points": 7.5, "projected": 16.82 },
           { "name": "Chuba Hubbard", "pos": "RB", "slot": "RB", "points": 0, "projected": 23.13 },
           { "name": "Malik Nabers", "pos": "WR", "slot": "WR", "points": 0, "projected": 14.05 },
           { "name": "Justin Jefferson", "pos": "WR", "slot": "WR", "points": 15.3, "projected": 20.25 },
