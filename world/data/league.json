@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "espn",
-  "generatedAt": "2026-12-16T17:53:37Z",
+  "generatedAt": "2026-12-16T23:56:54Z",
   "league": {
     "id": 70578866,
     "name": "Dan's Real Cool League",
@@ -211,14 +211,14 @@
           { "name": "Chase Brown", "pos": "RB", "slot": "RB", "points": 0, "projected": 15.58 },
           { "name": "Bhayshul Tuten", "pos": "RB", "slot": "RB", "points": 0, "projected": 15.48 },
           { "name": "CeeDee Lamb", "pos": "WR", "slot": "WR", "points": 0, "projected": 20.83 },
-          { "name": "Parker Washington", "pos": "WR", "slot": "WR", "points": 0, "projected": 15.1 },
+          { "name": "Garrett Wilson", "pos": "WR", "slot": "WR", "points": 0, "projected": 13.47 },
           { "name": "T.J. Hockenson", "pos": "TE", "slot": "TE", "points": 0, "projected": 11.74 },
-          { "name": "Garrett Wilson", "pos": "WR", "slot": "FLEX", "points": 0, "projected": 13.47 },
+          { "name": "Jameson Williams", "pos": "WR", "slot": "FLEX", "points": 0, "projected": 12.45 },
           { "name": "Steelers D/ST", "pos": "D/ST", "slot": "D/ST", "points": 0, "projected": 7.57 },
           { "name": "Drew Stevens", "pos": "K", "slot": "K", "points": 0, "projected": 11.08 }
         ],
         "bench": [
-          { "name": "Jameson Williams", "pos": "WR", "slot": "BE", "points": 0, "projected": 12.45 },
+          { "name": "Parker Washington", "pos": "WR", "slot": "BE", "points": 0, "projected": 15.1 },
           { "name": "Caleb Williams", "pos": "QB", "slot": "BE", "points": 0, "projected": 20.36 },
           { "name": "Kyle Pitts Sr.", "pos": "TE", "slot": "BE", "points": 0, "projected": 7.9 },
           { "name": "Kyle Monangai", "pos": "RB", "slot": "BE", "points": 0, "projected": 9.76 },
@@ -1214,7 +1214,7 @@
       "week": 15,
       "playoff": true,
       "bracket": "WINNERS",
-      "home": { "teamId": 5, "points": 0, "projected": 139.76 },
+      "home": { "teamId": 5, "points": 0, "projected": 137.11 },
       "away": { "teamId": 2, "points": 0, "projected": 106.41 },
       "winner": "undecided"
     },
