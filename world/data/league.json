@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "espn",
-  "generatedAt": "2026-12-16T06:56:38Z",
+  "generatedAt": "2026-12-16T17:53:37Z",
   "league": {
     "id": 70578866,
     "name": "Dan's Real Cool League",
@@ -83,20 +83,20 @@
         "starters": [
           { "name": "Joe Burrow", "pos": "QB", "slot": "QB", "points": 0, "projected": 27.24 },
           { "name": "Bijan Robinson", "pos": "RB", "slot": "RB", "points": 0, "projected": 19.93 },
-          { "name": "Bucky Irving", "pos": "RB", "slot": "RB", "points": 0, "projected": 22.37 },
+          { "name": "Bucky Irving", "pos": "RB", "slot": "RB", "points": 0, "projected": 0 },
           { "name": "Drake London", "pos": "WR", "slot": "WR", "points": 0, "projected": 15.47 },
-          { "name": "Rashee Rice", "pos": "WR", "slot": "WR", "points": 0, "projected": 9.66 },
-          { "name": "Cade Otton", "pos": "TE", "slot": "TE", "points": 0, "projected": 9.31 },
-          { "name": "Jordan Addison", "pos": "WR", "slot": "FLEX", "points": 0, "projected": 9.25 },
+          { "name": "DK Metcalf", "pos": "WR", "slot": "WR", "points": 0, "projected": 11.65 },
+          { "name": "Cade Otton", "pos": "TE", "slot": "TE", "points": 0, "projected": 9.32 },
+          { "name": "Jordyn Tyson", "pos": "WR", "slot": "FLEX", "points": 0, "projected": 8.3 },
           { "name": "Bills D/ST", "pos": "D/ST", "slot": "D/ST", "points": 0, "projected": 5.73 },
           { "name": "Jake Bates", "pos": "K", "slot": "K", "points": 0, "projected": 8.78 }
         ],
         "bench": [
+          { "name": "Rashee Rice", "pos": "WR", "slot": "BE", "points": 0, "projected": 9.66 },
           { "name": "Colston Loveland", "pos": "TE", "slot": "BE", "points": 0, "projected": 0 },
-          { "name": "DK Metcalf", "pos": "WR", "slot": "BE", "points": 0, "projected": 11.65 },
           { "name": "J.K. Dobbins", "pos": "RB", "slot": "BE", "points": 0, "projected": 4.86 },
+          { "name": "Jordan Addison", "pos": "WR", "slot": "BE", "points": 0, "projected": 9.25 },
           { "name": "Isiah Pacheco", "pos": "RB", "slot": "BE", "points": 0, "projected": 1.84 },
-          { "name": "Jordyn Tyson", "pos": "WR", "slot": "BE", "points": 0, "projected": 8.3 },
           { "name": "Harrison Butker", "pos": "K", "slot": "BE", "points": 0, "projected": 0 },
           { "name": "Kimani Vidal", "pos": "RB", "slot": "BE", "points": 0, "projected": 4.59 }
         ]
@@ -130,7 +130,7 @@
           { "name": "Zay Flowers", "pos": "WR", "slot": "WR", "points": 0, "projected": 14.28 },
           { "name": "Pat Freiermuth", "pos": "TE", "slot": "TE", "points": 0, "projected": 7.68 },
           { "name": "Tank Dell", "pos": "WR", "slot": "FLEX", "points": 0, "projected": 6.35 },
-          { "name": "Eagles D/ST", "pos": "D/ST", "slot": "D/ST", "points": 0, "projected": 5.38 },
+          { "name": "Eagles D/ST", "pos": "D/ST", "slot": "D/ST", "points": 0, "projected": 5.11 },
           { "name": "Tyler Bass", "pos": "K", "slot": "K", "points": 0, "projected": 9.66 }
         ],
         "bench": [
@@ -140,7 +140,7 @@
           { "name": "Brenton Strange", "pos": "TE", "slot": "BE", "points": 0, "projected": 6.77 },
           { "name": "Ameer Abdullah", "pos": "RB", "slot": "BE", "points": 0, "projected": 0.03 },
           { "name": "Andrei Iosivas", "pos": "WR", "slot": "BE", "points": 0, "projected": 3.12 },
-          { "name": "Baker Mayfield", "pos": "QB", "slot": "BE", "points": 0, "projected": 22.53 }
+          { "name": "Baker Mayfield", "pos": "QB", "slot": "BE", "points": 0, "projected": 22.48 }
         ]
       }
     },
@@ -168,7 +168,7 @@
           { "name": "Josh Allen", "pos": "QB", "slot": "QB", "points": 0, "projected": 25.33 },
           { "name": "Christian McCaffrey", "pos": "RB", "slot": "RB", "points": 0, "projected": 21.8 },
           { "name": "Ashton Jeanty", "pos": "RB", "slot": "RB", "points": 0, "projected": 15.37 },
-          { "name": "Emeka Egbuka", "pos": "WR", "slot": "WR", "points": 0, "projected": 12.01 },
+          { "name": "Emeka Egbuka", "pos": "WR", "slot": "WR", "points": 0, "projected": 12.02 },
           { "name": "Rome Odunze", "pos": "WR", "slot": "WR", "points": 0, "projected": 13 },
           { "name": "Tyler Warren", "pos": "TE", "slot": "TE", "points": 0, "projected": 10.33 },
           { "name": "Khalil Shakir", "pos": "WR", "slot": "FLEX", "points": 0, "projected": 11.66 },
@@ -243,30 +243,30 @@
       "pointsAgainst": 1630.74,
       "streakType": "LOSS",
       "streakLength": 3,
-      "moves": { "acquisitions": 10, "drops": 9, "trades": 0 },
+      "moves": { "acquisitions": 12, "drops": 11, "trades": 0 },
       "roster": {
         "ir": [{ "name": "Lamar Jackson", "pos": "QB" }],
         "emptyStarters": [],
         "badStarters": [],
         "starters": [
-          { "name": "Joe Milton III", "pos": "QB", "slot": "QB", "points": 0, "projected": 12.54 },
+          { "name": "Jordan Love", "pos": "QB", "slot": "QB", "points": 0, "projected": 26.1 },
           { "name": "Javonte Williams", "pos": "RB", "slot": "RB", "points": 0, "projected": 15.85 },
           { "name": "Jaylen Warren", "pos": "RB", "slot": "RB", "points": 0, "projected": 15.98 },
           { "name": "Ja'Marr Chase", "pos": "WR", "slot": "WR", "points": 0, "projected": 22.04 },
-          { "name": "Nico Collins", "pos": "WR", "slot": "WR", "points": 0, "projected": 12.42 },
+          { "name": "Deebo Samuel Sr.", "pos": "WR", "slot": "WR", "points": 0, "projected": 14.54 },
           { "name": "Isaiah Likely", "pos": "TE", "slot": "TE", "points": 0, "projected": 12.67 },
           { "name": "Mike Evans", "pos": "WR", "slot": "FLEX", "points": 0, "projected": 14.69 },
-          { "name": "Texans D/ST", "pos": "D/ST", "slot": "D/ST", "points": 0, "projected": 5.32 },
-          { "name": "Jake Elliott", "pos": "K", "slot": "K", "points": 0, "projected": 4.94 }
+          { "name": "Commanders D/ST", "pos": "D/ST", "slot": "D/ST", "points": 0, "projected": 7.15 },
+          { "name": "Will Reichard", "pos": "K", "slot": "K", "points": 0, "projected": 10.48 }
         ],
         "bench": [
+          { "name": "Nico Collins", "pos": "WR", "slot": "BE", "points": 0, "projected": 12.42 },
           { "name": "Quinshon Judkins", "pos": "RB", "slot": "BE", "points": 0, "projected": 14.37 },
+          { "name": "Texans D/ST", "pos": "D/ST", "slot": "BE", "points": 0, "projected": 5.32 },
           { "name": "Tyler Allgeier", "pos": "RB", "slot": "BE", "points": 0, "projected": 9.93 },
-          { "name": "Deebo Samuel Sr.", "pos": "WR", "slot": "BE", "points": 0, "projected": 14.54 },
           { "name": "Braelon Allen", "pos": "RB", "slot": "BE", "points": 0, "projected": 11.29 },
-          { "name": "Jordan Love", "pos": "QB", "slot": "BE", "points": 0, "projected": 26.1 },
-          { "name": "Chris Godwin Jr.", "pos": "WR", "slot": "BE", "points": 0, "projected": 8.9 },
-          { "name": "Cam Ward", "pos": "QB", "slot": "BE", "points": 0, "projected": 21.47 }
+          { "name": "Cam Ward", "pos": "QB", "slot": "BE", "points": 0, "projected": 21.47 },
+          { "name": "Joe Milton III", "pos": "QB", "slot": "BE", "points": 0, "projected": 12.54 }
         ]
       }
     },
@@ -296,9 +296,9 @@
           { "name": "Blake Corum", "pos": "RB", "slot": "RB", "points": 0, "projected": 20.03 },
           { "name": "Amon-Ra St. Brown", "pos": "WR", "slot": "WR", "points": 0, "projected": 17.93 },
           { "name": "Ladd McConkey", "pos": "WR", "slot": "WR", "points": 0, "projected": 13.18 },
-          { "name": "AJ Barner", "pos": "TE", "slot": "TE", "points": 0, "projected": 8.3 },
+          { "name": "AJ Barner", "pos": "TE", "slot": "TE", "points": 0, "projected": 8.31 },
           { "name": "Jakobi Meyers", "pos": "WR", "slot": "FLEX", "points": 0, "projected": 10.36 },
-          { "name": "Panthers D/ST", "pos": "D/ST", "slot": "D/ST", "points": 0, "projected": 4.36 },
+          { "name": "Panthers D/ST", "pos": "D/ST", "slot": "D/ST", "points": 0, "projected": 4.3 },
           { "name": "Ka'imi Fairbairn", "pos": "K", "slot": "K", "points": 0, "projected": 10.53 }
         ],
         "bench": [
@@ -333,7 +333,7 @@
         "emptyStarters": [],
         "badStarters": [],
         "starters": [
-          { "name": "Sam Darnold", "pos": "QB", "slot": "QB", "points": 0, "projected": 19.28 },
+          { "name": "Sam Darnold", "pos": "QB", "slot": "QB", "points": 0, "projected": 19.29 },
           { "name": "James Cook III", "pos": "RB", "slot": "RB", "points": 0, "projected": 18.47 },
           { "name": "Omarion Hampton", "pos": "RB", "slot": "RB", "points": 0, "projected": 11.27 },
           { "name": "DeVonta Smith", "pos": "WR", "slot": "WR", "points": 0, "projected": 14.31 },
@@ -368,7 +368,7 @@
       "pointsAgainst": 1591.6,
       "streakType": "WIN",
       "streakLength": 1,
-      "moves": { "acquisitions": 13, "drops": 12, "trades": 0 },
+      "moves": { "acquisitions": 14, "drops": 13, "trades": 0 },
       "roster": {
         "ir": [{ "name": "Jeremiyah Love", "pos": "RB" }],
         "emptyStarters": [],
@@ -377,21 +377,21 @@
           { "name": "Jared Goff", "pos": "QB", "slot": "QB", "points": 0, "projected": 18.53 },
           { "name": "Jonathan Taylor", "pos": "RB", "slot": "RB", "points": 0, "projected": 20.06 },
           { "name": "Tony Pollard", "pos": "RB", "slot": "RB", "points": 0, "projected": 20.62 },
+          { "name": "George Pickens", "pos": "WR", "slot": "WR", "points": 0, "projected": 14.25 },
           { "name": "Matthew Golden", "pos": "WR", "slot": "WR", "points": 0, "projected": 18.44 },
-          { "name": "Caleb Douglas", "pos": "WR", "slot": "WR", "points": 0, "projected": 11.08 },
           { "name": "Travis Kelce", "pos": "TE", "slot": "TE", "points": 0, "projected": 11.78 },
-          { "name": "Malachi Fields", "pos": "WR", "slot": "FLEX", "points": 0, "projected": 8.48 },
+          { "name": "Caleb Douglas", "pos": "WR", "slot": "FLEX", "points": 0, "projected": 11.08 },
           { "name": "Vikings D/ST", "pos": "D/ST", "slot": "D/ST", "points": 0, "projected": 5.54 },
           { "name": "Matt Gay", "pos": "K", "slot": "K", "points": 0, "projected": 9.62 }
         ],
         "bench": [
-          { "name": "George Pickens", "pos": "WR", "slot": "BE", "points": 0, "projected": 14.25 },
           { "name": "Davante Adams", "pos": "WR", "slot": "BE", "points": 0, "projected": 0 },
           { "name": "Dak Prescott", "pos": "QB", "slot": "BE", "points": 0, "projected": 20.48 },
           { "name": "Aaron Jones Sr.", "pos": "RB", "slot": "BE", "points": 0, "projected": 10.48 },
           { "name": "Tre Tucker", "pos": "WR", "slot": "BE", "points": 0, "projected": 7.42 },
           { "name": "Michael Mayer", "pos": "TE", "slot": "BE", "points": 0, "projected": 5.99 },
-          { "name": "Emanuel Wilson", "pos": "RB", "slot": "BE", "points": 0, "projected": 7.74 }
+          { "name": "Emanuel Wilson", "pos": "RB", "slot": "BE", "points": 0, "projected": 7.74 },
+          { "name": "Raheim Sanders", "pos": "RB", "slot": "BE", "points": 0, "projected": 1.2 }
         ]
       }
     },
@@ -419,7 +419,7 @@
           { "name": "Patrick Mahomes", "pos": "QB", "slot": "QB", "points": 0, "projected": 22.74 },
           { "name": "Kenneth Walker III", "pos": "RB", "slot": "RB", "points": 0, "projected": 23.2 },
           { "name": "Josh Jacobs", "pos": "RB", "slot": "RB", "points": 0, "projected": 18.04 },
-          { "name": "Jaxon Smith-Njigba", "pos": "WR", "slot": "WR", "points": 0, "projected": 21.61 },
+          { "name": "Jaxon Smith-Njigba", "pos": "WR", "slot": "WR", "points": 0, "projected": 21.65 },
           { "name": "Josh Downs", "pos": "WR", "slot": "WR", "points": 0, "projected": 9.84 },
           { "name": "Dalton Kincaid", "pos": "TE", "slot": "TE", "points": 0, "projected": 7.85 },
           { "name": "Christian Watson", "pos": "WR", "slot": "FLEX", "points": 0, "projected": 16.98 },
@@ -455,27 +455,26 @@
       "moves": { "acquisitions": 23, "drops": 23, "trades": 1 },
       "roster": {
         "ir": [],
-        "emptyStarters": [],
+        "emptyStarters": ["QB", "RB", "RB", "WR", "WR", "TE", "FLEX", "D/ST", "K"],
         "badStarters": [],
-        "starters": [
-          { "name": "Bo Nix", "pos": "QB", "slot": "QB", "points": 0, "projected": 23.34 },
-          { "name": "Zach Charbonnet", "pos": "RB", "slot": "RB", "points": 0, "projected": 20.3 },
-          { "name": "Justice Hill", "pos": "RB", "slot": "RB", "points": 0, "projected": 8.19 },
-          { "name": "Tee Higgins", "pos": "WR", "slot": "WR", "points": 0, "projected": 15.28 },
-          { "name": "Carnell Tate", "pos": "WR", "slot": "WR", "points": 0, "projected": 17.27 },
-          { "name": "Sam LaPorta", "pos": "TE", "slot": "TE", "points": 0, "projected": 9.64 },
-          { "name": "Marvin Harrison Jr.", "pos": "WR", "slot": "FLEX", "points": 0, "projected": 9.07 },
-          { "name": "Jaguars D/ST", "pos": "D/ST", "slot": "D/ST", "points": 0, "projected": 6.67 },
-          { "name": "Chris Boswell", "pos": "K", "slot": "K", "points": 0, "projected": 10.2 }
-        ],
+        "starters": [],
         "bench": [
+          { "name": "Tee Higgins", "pos": "WR", "slot": "BE", "points": 0, "projected": 15.28 },
           { "name": "Cam Skattebo", "pos": "RB", "slot": "BE", "points": 0, "projected": 10.14 },
+          { "name": "Carnell Tate", "pos": "WR", "slot": "BE", "points": 0, "projected": 17.27 },
+          { "name": "Sam LaPorta", "pos": "TE", "slot": "BE", "points": 0, "projected": 9.64 },
           { "name": "Matthew Stafford", "pos": "QB", "slot": "BE", "points": 0, "projected": 19.81 },
+          { "name": "Zach Charbonnet", "pos": "RB", "slot": "BE", "points": 0, "projected": 20.31 },
           { "name": "Buccaneers D/ST", "pos": "D/ST", "slot": "BE", "points": 0, "projected": 8.2 },
+          { "name": "Chris Boswell", "pos": "K", "slot": "BE", "points": 0, "projected": 10.2 },
+          { "name": "Jaguars D/ST", "pos": "D/ST", "slot": "BE", "points": 0, "projected": 6.67 },
           { "name": "Mack Hollins", "pos": "WR", "slot": "BE", "points": 0, "projected": 7.84 },
           { "name": "Xavier Hutchinson", "pos": "WR", "slot": "BE", "points": 0, "projected": 8.24 },
           { "name": "Courtland Sutton", "pos": "WR", "slot": "BE", "points": 0, "projected": 8.24 },
-          { "name": "Austin Ekeler", "pos": "RB", "slot": "BE", "points": 0, "projected": 7.85 }
+          { "name": "Justice Hill", "pos": "RB", "slot": "BE", "points": 0, "projected": 8.19 },
+          { "name": "Bo Nix", "pos": "QB", "slot": "BE", "points": 0, "projected": 23.34 },
+          { "name": "Austin Ekeler", "pos": "RB", "slot": "BE", "points": 0, "projected": 7.85 },
+          { "name": "Marvin Harrison Jr.", "pos": "WR", "slot": "BE", "points": 0, "projected": 9.07 }
         ]
       }
     },
@@ -494,30 +493,30 @@
       "pointsAgainst": 1662.76,
       "streakType": "WIN",
       "streakLength": 6,
-      "moves": { "acquisitions": 49, "drops": 47, "trades": 1 },
+      "moves": { "acquisitions": 51, "drops": 49, "trades": 1 },
       "roster": {
         "ir": [{ "name": "A.J. Brown", "pos": "WR" }],
         "emptyStarters": [],
         "badStarters": [],
         "starters": [
-          { "name": "Trevor Lawrence", "pos": "QB", "slot": "QB", "points": 0, "projected": 20.15 },
+          { "name": "Anthony Richardson Sr.", "pos": "QB", "slot": "QB", "points": 0, "projected": 23.21 },
           { "name": "Chuba Hubbard", "pos": "RB", "slot": "RB", "points": 0, "projected": 22.52 },
           { "name": "Jonah Coleman", "pos": "RB", "slot": "RB", "points": 0, "projected": 18.71 },
           { "name": "Malik Nabers", "pos": "WR", "slot": "WR", "points": 0, "projected": 13.97 },
           { "name": "Justin Jefferson", "pos": "WR", "slot": "WR", "points": 0, "projected": 20.77 },
           { "name": "George Kittle", "pos": "TE", "slot": "TE", "points": 0, "projected": 14.32 },
-          { "name": "KC Concepcion", "pos": "WR", "slot": "FLEX", "points": 0, "projected": 12.25 },
+          { "name": "Sean Tucker", "pos": "RB", "slot": "FLEX", "points": 0, "projected": 14.57 },
           { "name": "49ers D/ST", "pos": "D/ST", "slot": "D/ST", "points": 0, "projected": 9.1 },
           { "name": "Jason Sanders", "pos": "K", "slot": "K", "points": 0, "projected": 13.54 }
         ],
         "bench": [
           { "name": "Rhamondre Stevenson", "pos": "RB", "slot": "BE", "points": 0, "projected": 13.69 },
+          { "name": "Trevor Lawrence", "pos": "QB", "slot": "BE", "points": 0, "projected": 20.15 },
           { "name": "RJ Harvey", "pos": "RB", "slot": "BE", "points": 0, "projected": 12.17 },
           { "name": "Jalen Coker", "pos": "WR", "slot": "BE", "points": 0, "projected": 12.93 },
+          { "name": "KC Concepcion", "pos": "WR", "slot": "BE", "points": 0, "projected": 12.25 },
           { "name": "Packers D/ST", "pos": "D/ST", "slot": "BE", "points": 0, "projected": 7.27 },
-          { "name": "Bears D/ST", "pos": "D/ST", "slot": "BE", "points": 0, "projected": 4.85 },
-          { "name": "Jaylen Wright", "pos": "RB", "slot": "BE", "points": 0, "projected": 4.25 },
-          { "name": "Shedeur Sanders", "pos": "QB", "slot": "BE", "points": 0, "projected": 19.53 }
+          { "name": "Jaylen Wright", "pos": "RB", "slot": "BE", "points": 0, "projected": 4.25 }
         ]
       }
     }
@@ -1199,7 +1198,7 @@
       "week": 15,
       "playoff": true,
       "bracket": "WINNERS",
-      "home": { "teamId": 10, "points": 0, "projected": 136.81 },
+      "home": { "teamId": 10, "points": 0, "projected": 136.85 },
       "away": null,
       "winner": "undecided"
     },
@@ -1207,8 +1206,8 @@
       "week": 15,
       "playoff": true,
       "bracket": "WINNERS",
-      "home": { "teamId": 12, "points": 0, "projected": 145.33 },
-      "away": { "teamId": 6, "points": 0, "projected": 116.44 },
+      "home": { "teamId": 12, "points": 0, "projected": 150.71 },
+      "away": { "teamId": 6, "points": 0, "projected": 139.5 },
       "winner": "undecided"
     },
     {
@@ -1216,14 +1215,14 @@
       "playoff": true,
       "bracket": "WINNERS",
       "home": { "teamId": 5, "points": 0, "projected": 139.76 },
-      "away": { "teamId": 2, "points": 0, "projected": 127.73 },
+      "away": { "teamId": 2, "points": 0, "projected": 106.41 },
       "winner": "undecided"
     },
     {
       "week": 15,
       "playoff": true,
       "bracket": "WINNERS",
-      "home": { "teamId": 9, "points": 0, "projected": 124.15 },
+      "home": { "teamId": 9, "points": 0, "projected": 129.91 },
       "away": null,
       "winner": "undecided"
     },
@@ -1231,7 +1230,7 @@
       "week": 15,
       "playoff": true,
       "bracket": "CONSOLATION",
-      "home": { "teamId": 3, "points": 0, "projected": 101.67 },
+      "home": { "teamId": 3, "points": 0, "projected": 101.4 },
       "away": { "teamId": 1, "points": 0, "projected": 102.44 },
       "winner": "undecided"
     },
@@ -1239,16 +1238,16 @@
       "week": 15,
       "playoff": true,
       "bracket": "CONSOLATION",
-      "home": { "teamId": 11, "points": 0, "projected": 119.97 },
-      "away": { "teamId": 4, "points": 0, "projected": 130.76 },
+      "home": { "teamId": 11, "points": 0, "projected": 0 },
+      "away": { "teamId": 4, "points": 0, "projected": 130.77 },
       "winner": "undecided"
     },
     {
       "week": 15,
       "playoff": true,
       "bracket": "CONSOLATION",
-      "home": { "teamId": 7, "points": 0, "projected": 116.52 },
-      "away": { "teamId": 8, "points": 0, "projected": 109.54 },
+      "home": { "teamId": 7, "points": 0, "projected": 116.46 },
+      "away": { "teamId": 8, "points": 0, "projected": 109.56 },
       "winner": "undecided"
     }
   ],
