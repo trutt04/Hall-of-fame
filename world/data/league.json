@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "espn",
-  "generatedAt": "2026-12-18T19:39:42Z",
+  "generatedAt": "2026-12-18T23:33:18Z",
   "league": {
     "id": 70578866,
     "name": "Dan's Real Cool League",
@@ -37,7 +37,7 @@
       "roster": {
         "ir": [{ "name": "Wan'Dale Robinson", "pos": "WR" }],
         "emptyStarters": [],
-        "badStarters": [],
+        "badStarters": [{ "name": "Sione Vaki", "pos": "RB", "slot": "RB", "why": "OUT" }],
         "starters": [
           { "name": "C.J. Stroud", "pos": "QB", "slot": "QB", "points": 0, "projected": 18.68 },
           { "name": "Breece Hall", "pos": "RB", "slot": "RB", "points": 0, "projected": 14.03 },
