@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "espn",
-  "generatedAt": "2026-12-18T23:33:18Z",
+  "generatedAt": "2026-12-19T04:55:04Z",
   "league": {
     "id": 70578866,
     "name": "Dan's Real Cool League",
@@ -417,22 +417,22 @@
         "badStarters": [],
         "starters": [
           { "name": "Patrick Mahomes", "pos": "QB", "slot": "QB", "points": 0, "projected": 22.74 },
-          { "name": "Kenneth Walker III", "pos": "RB", "slot": "RB", "points": 0, "projected": 23.2 },
+          { "name": "D'Andre Swift", "pos": "RB", "slot": "RB", "points": 0, "projected": 14.4 },
           { "name": "Josh Jacobs", "pos": "RB", "slot": "RB", "points": 0, "projected": 18.04 },
           { "name": "Jaxon Smith-Njigba", "pos": "WR", "slot": "WR", "points": 0, "projected": 21.64 },
-          { "name": "Josh Downs", "pos": "WR", "slot": "WR", "points": 0, "projected": 9.84 },
-          { "name": "Dalton Kincaid", "pos": "TE", "slot": "TE", "points": 0, "projected": 7.86 },
-          { "name": "Christian Watson", "pos": "WR", "slot": "FLEX", "points": 0, "projected": 16.98 },
+          { "name": "Christian Watson", "pos": "WR", "slot": "WR", "points": 0, "projected": 16.98 },
+          { "name": "Trey McBride", "pos": "TE", "slot": "TE", "points": 0, "projected": 15.43 },
+          { "name": "Kenneth Walker III", "pos": "RB", "slot": "FLEX", "points": 0, "projected": 23.2 },
           { "name": "Browns D/ST", "pos": "D/ST", "slot": "D/ST", "points": 0, "projected": 7.73 },
           { "name": "Cameron Dicker", "pos": "K", "slot": "K", "points": 1, "projected": 8.76 }
         ],
         "bench": [
-          { "name": "Trey McBride", "pos": "TE", "slot": "BE", "points": 0, "projected": 15.43 },
-          { "name": "D'Andre Swift", "pos": "RB", "slot": "BE", "points": 0, "projected": 14.4 },
           { "name": "Luther Burden III", "pos": "WR", "slot": "BE", "points": 0, "projected": 12.53 },
           { "name": "Jayden Daniels", "pos": "QB", "slot": "BE", "points": 0, "projected": 22.36 },
+          { "name": "Dalton Kincaid", "pos": "TE", "slot": "BE", "points": 0, "projected": 7.86 },
           { "name": "Emmett Johnson", "pos": "RB", "slot": "BE", "points": 0, "projected": 6.15 },
           { "name": "Ollie Gordon II", "pos": "RB", "slot": "BE", "points": 0, "projected": 13.98 },
+          { "name": "Josh Downs", "pos": "WR", "slot": "BE", "points": 0, "projected": 9.84 },
           { "name": "Brandon Aiyuk", "pos": "WR", "slot": "BE", "points": 0, "projected": 0 }
         ]
       }
@@ -1198,7 +1198,7 @@
       "week": 15,
       "playoff": true,
       "bracket": "WINNERS",
-      "home": { "teamId": 10, "points": 1, "projected": 129.03 },
+      "home": { "teamId": 10, "points": 1, "projected": 141.17 },
       "away": null,
       "winner": "undecided"
     },
