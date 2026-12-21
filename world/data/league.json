@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "espn",
-  "generatedAt": "2026-12-21T05:16:37Z",
+  "generatedAt": "2026-12-21T22:29:34Z",
   "league": {
     "id": 70578866,
     "name": "Dan's Real Cool League",
@@ -205,7 +205,7 @@
       "roster": {
         "ir": [],
         "emptyStarters": [],
-        "badStarters": [],
+        "badStarters": [{ "name": "Drew Stevens", "pos": "K", "slot": "K", "why": "IR" }],
         "starters": [
           { "name": "Brock Purdy", "pos": "QB", "slot": "QB", "points": 32.58, "projected": 28.91 },
           { "name": "Chase Brown", "pos": "RB", "slot": "RB", "points": 11.1, "projected": 15.58 },
