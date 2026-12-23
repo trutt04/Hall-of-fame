@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "espn",
-  "generatedAt": "2026-12-22T19:09:08Z",
+  "generatedAt": "2026-12-23T00:20:42Z",
   "league": {
     "id": 70578866,
     "name": "Dan's Real Cool League",
@@ -208,21 +208,21 @@
         "badStarters": [{ "name": "Drew Stevens", "pos": "K", "slot": "K", "why": "IR" }],
         "starters": [
           { "name": "Brock Purdy", "pos": "QB", "slot": "QB", "points": 0, "projected": 23.64 },
-          { "name": "Chase Brown", "pos": "RB", "slot": "RB", "points": 0, "projected": 0 },
           { "name": "Bhayshul Tuten", "pos": "RB", "slot": "RB", "points": 0, "projected": 18.65 },
+          { "name": "Kyle Monangai", "pos": "RB", "slot": "RB", "points": 0, "projected": 11.85 },
           { "name": "CeeDee Lamb", "pos": "WR", "slot": "WR", "points": 0, "projected": 19.93 },
-          { "name": "Garrett Wilson", "pos": "WR", "slot": "WR", "points": 0, "projected": 12.74 },
+          { "name": "Parker Washington", "pos": "WR", "slot": "WR", "points": 0, "projected": 17.13 },
           { "name": "T.J. Hockenson", "pos": "TE", "slot": "TE", "points": 0, "projected": 11.65 },
           { "name": "Pat Bryant", "pos": "WR", "slot": "FLEX", "points": 0, "projected": 12.86 },
           { "name": "Steelers D/ST", "pos": "D/ST", "slot": "D/ST", "points": 0, "projected": 6.7 },
           { "name": "Drew Stevens", "pos": "K", "slot": "K", "points": 0, "projected": 0 }
         ],
         "bench": [
+          { "name": "Chase Brown", "pos": "RB", "slot": "BE", "points": 0, "projected": 0 },
+          { "name": "Garrett Wilson", "pos": "WR", "slot": "BE", "points": 0, "projected": 12.74 },
           { "name": "Jameson Williams", "pos": "WR", "slot": "BE", "points": 0, "projected": 13.33 },
-          { "name": "Parker Washington", "pos": "WR", "slot": "BE", "points": 0, "projected": 17.13 },
           { "name": "Caleb Williams", "pos": "QB", "slot": "BE", "points": 0, "projected": 23.93 },
           { "name": "Kyle Pitts Sr.", "pos": "TE", "slot": "BE", "points": 0, "projected": 7.69 },
-          { "name": "Kyle Monangai", "pos": "RB", "slot": "BE", "points": 0, "projected": 11.85 },
           { "name": "Kaelon Black", "pos": "RB", "slot": "BE", "points": 0, "projected": 5.21 },
           { "name": "Ben Yurosek", "pos": "TE", "slot": "BE", "points": 0, "projected": 2.2 }
         ]
@@ -1263,7 +1263,7 @@
       "playoff": true,
       "bracket": "WINNERS",
       "home": { "teamId": 9, "points": 0, "projected": 136.82 },
-      "away": { "teamId": 5, "points": 0, "projected": 106.16 },
+      "away": { "teamId": 5, "points": 0, "projected": 122.41 },
       "winner": "undecided"
     },
     {
