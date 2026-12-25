@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "espn",
-  "generatedAt": "2026-12-25T10:14:13Z",
+  "generatedAt": "2026-12-25T17:37:46Z",
   "league": {
     "id": 70578866,
     "name": "Dan's Real Cool League",
@@ -300,16 +300,16 @@
           { "name": "Jakobi Meyers", "pos": "WR", "slot": "WR", "points": 0, "projected": 11.66 },
           { "name": "Elic Ayomanor", "pos": "WR", "slot": "WR", "points": 0, "projected": 12.11 },
           { "name": "Brock Bowers", "pos": "TE", "slot": "TE", "points": 0, "projected": 16.99 },
-          { "name": "Adonai Mitchell", "pos": "WR", "slot": "FLEX", "points": 0, "projected": 8.57 },
+          { "name": "Ladd McConkey", "pos": "WR", "slot": "FLEX", "points": 0, "projected": 13.5 },
           { "name": "Jets D/ST", "pos": "D/ST", "slot": "D/ST", "points": 0, "projected": 7.34 },
           { "name": "Ka'imi Fairbairn", "pos": "K", "slot": "K", "points": 6, "projected": 9.61 }
         ],
         "bench": [
           { "name": "Amon-Ra St. Brown", "pos": "WR", "slot": "BE", "points": 0, "projected": 18.99 },
-          { "name": "Ladd McConkey", "pos": "WR", "slot": "BE", "points": 0, "projected": 13.5 },
           { "name": "Rico Dowdle", "pos": "RB", "slot": "BE", "points": 0, "projected": 9.84 },
           { "name": "Xavier Worthy", "pos": "WR", "slot": "BE", "points": 0, "projected": 5 },
           { "name": "Antonio Williams", "pos": "WR", "slot": "BE", "points": 0, "projected": 9.38 },
+          { "name": "Adonai Mitchell", "pos": "WR", "slot": "BE", "points": 0, "projected": 8.57 },
           { "name": "Kirk Cousins", "pos": "QB", "slot": "BE", "points": 0, "projected": 18.33 },
           { "name": "AJ Barner", "pos": "TE", "slot": "BE", "points": 0, "projected": 7.2 }
         ]
@@ -1290,7 +1290,7 @@
       "playoff": true,
       "bracket": "CONSOLATION",
       "home": { "teamId": 3, "points": 3, "projected": 82.27 },
-      "away": { "teamId": 7, "points": 6, "projected": 115.21 },
+      "away": { "teamId": 7, "points": 6, "projected": 120.14 },
       "winner": "undecided"
     },
     {
