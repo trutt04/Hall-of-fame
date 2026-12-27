@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "espn",
-  "generatedAt": "2026-12-27T00:34:02Z",
+  "generatedAt": "2026-12-27T01:00:19Z",
   "league": {
     "id": 70578866,
     "name": "Dan's Real Cool League",
@@ -1268,7 +1268,7 @@
       "week": 16,
       "playoff": true,
       "bracket": "WINNERS",
-      "home": { "teamId": 9, "points": 44.9, "projected": 135.43 },
+      "home": { "teamId": 9, "points": 44.9, "projected": 134.85 },
       "away": { "teamId": 5, "points": 47.5, "projected": 129.26 },
       "winner": "undecided"
     },
@@ -1276,8 +1276,8 @@
       "week": 16,
       "playoff": true,
       "bracket": "CONSOLATION",
-      "home": { "teamId": 6, "points": 47.5, "projected": 115.29 },
-      "away": { "teamId": 2, "points": 43.78, "projected": 81.95 },
+      "home": { "teamId": 6, "points": 47.5, "projected": 114.62 },
+      "away": { "teamId": 2, "points": 43.78, "projected": 81.17 },
       "winner": "undecided"
     },
     {
@@ -1285,7 +1285,7 @@
       "playoff": true,
       "bracket": "CONSOLATION",
       "home": { "teamId": 1, "points": 40.06, "projected": 128.47 },
-      "away": { "teamId": 4, "points": 78.04, "projected": 138.03 },
+      "away": { "teamId": 4, "points": 78.04, "projected": 137.36 },
       "winner": "undecided"
     },
     {
@@ -1301,7 +1301,7 @@
       "playoff": true,
       "bracket": "CONSOLATION",
       "home": { "teamId": 11, "points": 0, "projected": 0 },
-      "away": { "teamId": 8, "points": 55.32, "projected": 105.79 },
+      "away": { "teamId": 8, "points": 55.32, "projected": 105.31 },
       "winner": "undecided"
     }
   ],
