@@ -2,9 +2,9 @@
   "schema": 1,
   "ok": true,
   "reason": "ok",
-  "detail": "Synced season 2026, week 16",
-  "lastAttempt": "2026-12-29T03:34:01Z",
-  "lastSuccess": "2026-12-29T03:34:01Z",
+  "detail": "Synced season 2026, week 17",
+  "lastAttempt": "2026-12-29T08:07:08Z",
+  "lastSuccess": "2026-12-29T08:07:08Z",
   "consecutiveFailures": 0,
   "internal": { "failingSince": null, "alertSent": false, "historyCheckedAt": "2026-12-28T16:17:49Z" }
 }
