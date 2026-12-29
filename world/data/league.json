@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "espn",
-  "generatedAt": "2026-12-29T08:07:08Z",
+  "generatedAt": "2026-12-29T16:29:09Z",
   "league": {
     "id": 70578866,
     "name": "Dan's Real Cool League",
@@ -79,10 +79,7 @@
       "roster": {
         "ir": [{ "name": "Alec Pierce", "pos": "WR" }],
         "emptyStarters": [],
-        "badStarters": [
-          { "name": "Bijan Robinson", "pos": "RB", "slot": "RB", "why": "OUT" },
-          { "name": "Drake London", "pos": "WR", "slot": "WR", "why": "OUT" }
-        ],
+        "badStarters": [],
         "starters": [
           { "name": "Joe Burrow", "pos": "QB", "slot": "QB", "points": 0, "projected": 25.63 },
           { "name": "Bijan Robinson", "pos": "RB", "slot": "RB", "points": 0, "projected": 18.65 },
@@ -124,10 +121,7 @@
       "roster": {
         "ir": [],
         "emptyStarters": [],
-        "badStarters": [
-          { "name": "Saquon Barkley", "pos": "RB", "slot": "RB", "why": "IR" },
-          { "name": "Tank Dell", "pos": "WR", "slot": "FLEX", "why": "OUT" }
-        ],
+        "badStarters": [{ "name": "Saquon Barkley", "pos": "RB", "slot": "RB", "why": "IR" }],
         "starters": [
           { "name": "Bryce Young", "pos": "QB", "slot": "QB", "points": 0, "projected": 19.59 },
           { "name": "Saquon Barkley", "pos": "RB", "slot": "RB", "points": 0, "projected": 0 },
@@ -376,7 +370,7 @@
       "streakLength": 1,
       "moves": { "acquisitions": 15, "drops": 14, "trades": 0 },
       "roster": {
-        "ir": [{ "name": "Jeremiyah Love", "pos": "RB" }],
+        "ir": [{ "name": "Davante Adams", "pos": "WR" }],
         "emptyStarters": [],
         "badStarters": [],
         "starters": [
@@ -386,16 +380,16 @@
           { "name": "George Pickens", "pos": "WR", "slot": "WR", "points": 0, "projected": 16.66 },
           { "name": "Matthew Golden", "pos": "WR", "slot": "WR", "points": 0, "projected": 15.19 },
           { "name": "Travis Kelce", "pos": "TE", "slot": "TE", "points": 0, "projected": 14.15 },
-          { "name": "Emanuel Wilson", "pos": "RB", "slot": "FLEX", "points": 0, "projected": 9.23 },
+          { "name": "Jeremiyah Love", "pos": "RB", "slot": "FLEX", "points": 0, "projected": 13.47 },
           { "name": "Vikings D/ST", "pos": "D/ST", "slot": "D/ST", "points": 0, "projected": 6.85 },
           { "name": "Matt Gay", "pos": "K", "slot": "K", "points": 0, "projected": 11.08 }
         ],
         "bench": [
-          { "name": "Davante Adams", "pos": "WR", "slot": "BE", "points": 0, "projected": 0 },
           { "name": "Aaron Jones Sr.", "pos": "RB", "slot": "BE", "points": 0, "projected": 10.86 },
           { "name": "Jared Goff", "pos": "QB", "slot": "BE", "points": 0, "projected": 20.1 },
           { "name": "Tre Tucker", "pos": "WR", "slot": "BE", "points": 0, "projected": 7.99 },
           { "name": "Caleb Douglas", "pos": "WR", "slot": "BE", "points": 0, "projected": 12.51 },
+          { "name": "Emanuel Wilson", "pos": "RB", "slot": "BE", "points": 0, "projected": 9.23 },
           { "name": "Raheim Sanders", "pos": "RB", "slot": "BE", "points": 0, "projected": 1.42 },
           { "name": "Justin Herbert", "pos": "QB", "slot": "BE", "points": 0, "projected": 14.38 }
         ]
@@ -1309,7 +1303,7 @@
       "playoff": true,
       "bracket": "WINNERS",
       "home": { "teamId": 10, "points": 0, "projected": 144.74 },
-      "away": { "teamId": 9, "points": 0, "projected": 131.32 },
+      "away": { "teamId": 9, "points": 0, "projected": 135.55 },
       "winner": "undecided"
     },
     {
@@ -1325,7 +1319,7 @@
       "playoff": true,
       "bracket": "CONSOLATION",
       "home": { "teamId": 6, "points": 0, "projected": 128.66 },
-      "away": { "teamId": 2, "points": 0, "projected": 78.8 },
+      "away": { "teamId": 2, "points": 0, "projected": 112.54 },
       "winner": "undecided"
     },
     {
@@ -1348,7 +1342,7 @@
       "week": 17,
       "playoff": true,
       "bracket": "CONSOLATION",
-      "home": { "teamId": 3, "points": 0, "projected": 82.4 },
+      "home": { "teamId": 3, "points": 0, "projected": 90.28 },
       "away": { "teamId": 11, "points": 0, "projected": 0 },
       "winner": "undecided"
     }
