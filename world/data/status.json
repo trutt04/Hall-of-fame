@@ -3,8 +3,8 @@
   "ok": true,
   "reason": "ok",
   "detail": "Synced season 2026, week 17",
-  "lastAttempt": "2026-12-30T11:44:56Z",
-  "lastSuccess": "2026-12-30T11:44:56Z",
+  "lastAttempt": "2026-12-30T19:24:29Z",
+  "lastSuccess": "2026-12-30T19:24:29Z",
   "consecutiveFailures": 0,
-  "internal": { "failingSince": null, "alertSent": false, "historyCheckedAt": "2026-12-29T16:29:09Z" }
+  "internal": { "failingSince": null, "alertSent": false, "historyCheckedAt": "2026-12-30T19:24:29Z" }
 }
