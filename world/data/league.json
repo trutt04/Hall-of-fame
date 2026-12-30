@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "espn",
-  "generatedAt": "2026-12-30T03:26:32Z",
+  "generatedAt": "2026-12-30T11:44:56Z",
   "league": {
     "id": 70578866,
     "name": "Dan's Real Cool League",
@@ -368,7 +368,7 @@
       "pointsAgainst": 1591.6,
       "streakType": "WIN",
       "streakLength": 1,
-      "moves": { "acquisitions": 15, "drops": 14, "trades": 0 },
+      "moves": { "acquisitions": 17, "drops": 16, "trades": 0 },
       "roster": {
         "ir": [{ "name": "Davante Adams", "pos": "WR" }],
         "emptyStarters": [],
@@ -390,14 +390,14 @@
           { "name": "Tre Tucker", "pos": "WR", "slot": "BE", "points": 0, "projected": 8.61 },
           { "name": "Caleb Douglas", "pos": "WR", "slot": "BE", "points": 0, "projected": 12.48 },
           { "name": "Emanuel Wilson", "pos": "RB", "slot": "BE", "points": 0, "projected": 9.24 },
-          { "name": "Raheim Sanders", "pos": "RB", "slot": "BE", "points": 0, "projected": 1.42 },
-          { "name": "Justin Herbert", "pos": "QB", "slot": "BE", "points": 0, "projected": 14.4 }
+          { "name": "Audric Estime", "pos": "RB", "slot": "BE", "points": 0, "projected": 10.71 },
+          { "name": "Spencer Rattler", "pos": "QB", "slot": "BE", "points": 0, "projected": 19.48 }
         ]
       }
     },
     {
       "id": 10,
-      "name": "GIBBS ME THE BELT 🥇",
+      "name": "El Presidente",
       "abbrev": "🥇",
       "owner": "Tony",
       "ownerKey": "o_a77b4017",
