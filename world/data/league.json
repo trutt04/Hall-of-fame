@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "espn",
-  "generatedAt": "2026-12-30T11:44:56Z",
+  "generatedAt": "2026-12-31T07:52:35Z",
   "league": {
     "id": 70578866,
     "name": "Dan's Real Cool League",
@@ -117,15 +117,15 @@
       "pointsAgainst": 1600.42,
       "streakType": "WIN",
       "streakLength": 4,
-      "moves": { "acquisitions": 19, "drops": 19, "trades": 0 },
+      "moves": { "acquisitions": 20, "drops": 20, "trades": 0 },
       "roster": {
         "ir": [],
         "emptyStarters": [],
-        "badStarters": [{ "name": "Saquon Barkley", "pos": "RB", "slot": "RB", "why": "IR" }],
+        "badStarters": [],
         "starters": [
           { "name": "Bryce Young", "pos": "QB", "slot": "QB", "points": 0, "projected": 19.58 },
-          { "name": "Saquon Barkley", "pos": "RB", "slot": "RB", "points": 0, "projected": 0 },
           { "name": "Derrick Henry", "pos": "RB", "slot": "RB", "points": 0, "projected": 12.86 },
+          { "name": "Emari Demercado", "pos": "RB", "slot": "RB", "points": 0, "projected": 8.46 },
           { "name": "Tetairoa McMillan", "pos": "WR", "slot": "WR", "points": 0, "projected": 15.23 },
           { "name": "Zay Flowers", "pos": "WR", "slot": "WR", "points": 0, "projected": 15.38 },
           { "name": "Brenton Strange", "pos": "TE", "slot": "TE", "points": 0, "projected": 6.36 },
@@ -1342,7 +1342,7 @@
       "week": 17,
       "playoff": true,
       "bracket": "CONSOLATION",
-      "home": { "teamId": 3, "points": 0, "projected": 90.3 },
+      "home": { "teamId": 3, "points": 0, "projected": 98.77 },
       "away": { "teamId": 11, "points": 0, "projected": 0 },
       "winner": "undecided"
     }
